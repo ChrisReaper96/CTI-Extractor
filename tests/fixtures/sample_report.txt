@@ -1,0 +1,24 @@
+APT29 Spearphishing Campaign Targets European Diplomats
+
+Summary
+In March, we observed APT29 (also tracked as Cozy Bear and NOBELIUM) delivering
+spearphishing emails from diplomat-office[at]mail-gov[.]eu to foreign ministries.
+The lure linked to hxxps://invite-portal[.]com/agenda/download.php?id=7731 which
+dropped a ZIP archive named agenda.zip containing a malicious LNK file.
+
+Execution chain
+The LNK launched PowerShell (T1059.001) to fetch a second stage from
+hxxp://185.220.101[.]47/stage2.bin. Persistence was established via Scheduled Task (T1053.005),
+and the operators used Mimikatz for OS Credential Dumping. Lateral movement relied on
+Cobalt Strike beacons communicating with update-cdn[.]net and 2a01:4f8:c17:3b6e::1.
+Internal hosts at 10.20.30.40 were scanned with AdFind.
+
+Indicators
+SHA256: 3b4f1c2d9e8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c
+MD5:    d41d8cd98f00b204e9800998ecf8427e
+SHA1:   da39a3ee5e6b4b0d3255bfef95601890afd80709
+The loader exploited CVE-2023-38831 in WinRAR.
+
+Notes
+The silence on the network after hours made the beacon traffic easy to spot.
+Version 1.2.3 of the tool was referenced in report.pdf and setup.exe.

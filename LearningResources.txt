@@ -1,0 +1,257 @@
+===============================================================================
+            CTI-EXTRACTOR - LEARNING RESOURCES (VIDEOS + WEBSITES)
+===============================================================================
+
+All links were checked on 2026-10-07. Suggested order: go top to bottom.
+Part A = understand the security side ("what" and "why").
+Part B = understand the programming side ("how it is built").
+Part C = similar tools and real reports to practise on.
+
+
+###############################################################################
+PART A - UNDERSTANDING THE SECURITY IDEAS
+###############################################################################
+
+-------------------------------------------------------------------------------
+A1. What is Cyber Threat Intelligence (CTI)?   <- START HERE
+-------------------------------------------------------------------------------
+VIDEOS
+  * Introduction to Cyber Threat Intelligence (CTI) for Beginners
+    (iTeachCybersecurity Academy)
+    https://www.youtube.com/watch?v=_NqnKjsS1ZE
+
+  * Cyber Threat Intelligence Lifecycle (Tom Olzak)
+    https://www.youtube.com/watch?v=SLzryGPG-iI
+
+  * Cyber Threat Intelligence for Beginners: Full Course 2026
+    (iTeachCybersecurity Academy) - long, watch later if you want depth
+    https://www.youtube.com/watch?v=QOtz5jtAekY
+
+WEBSITES
+  * CrowdStrike - "What is Cyber Threat Intelligence?" (easy article)
+    https://www.crowdstrike.com/en-us/cybersecurity-101/threat-intelligence/
+
+  * TryHackMe - Intro to Cyber Threat Intelligence (free hands-on room)
+    https://tryhackme.com/room/cyberthreatintel
+
+
+-------------------------------------------------------------------------------
+A2. What are IOCs (Indicators of Compromise)?
+-------------------------------------------------------------------------------
+VIDEOS
+  * What Are Indicators of Compromise (IOC)? (Trend Micro)
+    https://www.youtube.com/watch?v=T9OlnPxpHnc
+
+  * Indicators of Attack and Indicators of Compromise (Tom Olzak)
+    https://www.youtube.com/watch?v=QNvjPKJg2jo
+
+  * What Is the Pyramid of Pain? Threat Detection Explained (TryHackMe)
+    -> explains why IPs/hashes are "easy" IOCs and TTPs are "hard" ones
+    https://www.youtube.com/watch?v=DIEGlJQfSik
+
+  * David Bianco - Pyramid of Pain (original talk by its creator, RVAsec)
+    https://www.youtube.com/watch?v=zlAWbdSlhaQ
+
+WEBSITES
+  * The Pyramid of Pain - David Bianco's original blog post (2013)
+    https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html
+
+
+-------------------------------------------------------------------------------
+A3. What is MITRE ATT&CK? (techniques, tactics, groups, software)
+-------------------------------------------------------------------------------
+VIDEOS
+  * What is the MITRE ATT&CK? Explained in 3 Minutes (That Cyber Guy)
+    https://www.youtube.com/watch?v=AaonuomrLt0
+
+  * Introduction to the MITRE ATT&CK Framework (Cyber Ranges)
+    https://www.youtube.com/watch?v=66MOugK0ibc
+
+  * Understanding the MITRE ATT&CK Framework - A Practical Example
+    (Hacking Tricks)
+    https://www.youtube.com/watch?v=G8nPkwRTWWE
+
+  * MITRE ATT&CK Explained: Understanding its Practical Use (Cyb3r_0verwatch)
+    https://www.youtube.com/watch?v=IPI0ABULzkQ
+
+  * Summiting the Pyramid of Pain: Operationalizing ATT&CK
+    (official MITRE ATT&CKcon 2018 talk) - more advanced
+    https://www.youtube.com/watch?v=YhsN5pBDrGY
+
+WEBSITES
+  * MITRE ATT&CK - the official site (browse techniques, groups, software)
+    https://attack.mitre.org/
+      - Groups (threat actors):   https://attack.mitre.org/groups/
+      - Software (malware/tools): https://attack.mitre.org/software/
+
+  * MITRE ATT&CK - Getting Started guide
+    https://attack.mitre.org/resources/getting-started/
+
+  * CISA - Best Practices for MITRE ATT&CK Mapping (PDF)
+    -> exactly what our tool tries to do automatically
+    https://www.cisa.gov/sites/default/files/publications/Best%20Practices%20for%20MITRE%20ATTCK%20Mapping.pdf
+
+  * TryHackMe - MITRE room (free hands-on)
+    https://tryhackme.com/room/mitre
+
+  * Your own Obsidian notes:
+    Desktop\Claude Seccond Brain\Mitre ATT&CK
+
+
+-------------------------------------------------------------------------------
+A4. Threat actors & malware (who the attackers are)
+-------------------------------------------------------------------------------
+  * Google Cloud / Mandiant - APT Groups list (who is APT29, APT28 ...)
+    https://cloud.google.com/security/resources/insights/apt-groups
+
+  * Malpedia - encyclopedia of malware families and actors
+    https://malpedia.caad.fkie.fraunhofer.de/
+
+
+-------------------------------------------------------------------------------
+A5. STIX (the standard format for sharing CTI) - for a future version
+-------------------------------------------------------------------------------
+  * OASIS CTI Documentation - STIX 2.1 introduction
+    https://oasis-open.github.io/cti-documentation/
+
+  * MITRE's ATT&CK data in STIX format (this is what our tool downloads)
+    https://github.com/mitre/cti
+
+
+###############################################################################
+PART B - UNDERSTANDING HOW IT IS BUILT (PYTHON)
+###############################################################################
+
+-------------------------------------------------------------------------------
+B1. Regular expressions (regex) - THE most important skill for this project
+-------------------------------------------------------------------------------
+Regex is how ioc.py finds IPs, URLs, hashes etc. inside text.
+
+VIDEOS
+  * Regular Expressions (Regex) Tutorial: How to Match Any Pattern of Text
+    (Corey Schafer) - best general intro
+    https://www.youtube.com/watch?v=sa-TUpSx1JA
+
+  * Python Tutorial: re Module - How to Write and Match Regular Expressions
+    (Corey Schafer) - same thing, in Python
+    https://www.youtube.com/watch?v=K8L6KVGG-7o
+
+WEBSITES
+  * regex101 - PLAYGROUND: paste a regex + text and see what matches.
+    Choose "Python" flavour on the left. Try the patterns from ioc.py here!
+    https://regex101.com/
+
+  * Python Regular Expression HOWTO (official, beginner friendly)
+    https://docs.python.org/3/howto/regex.html
+
+  * Python "re" module reference (official)
+    https://docs.python.org/3/library/re.html
+
+  * Real Python - Regular Expressions: Regexes in Python
+    https://realpython.com/regex-python/
+
+
+-------------------------------------------------------------------------------
+B2. Virtual environments (the ".venv" folder)
+-------------------------------------------------------------------------------
+  * VIDEO: Python Tutorial: VENV (Windows) - Corey Schafer
+    https://www.youtube.com/watch?v=APOPm01BVrk
+
+  * Official tutorial: Virtual Environments and Packages
+    https://docs.python.org/3/tutorial/venv.html
+
+  * Real Python - Python Virtual Environments: A Primer
+    https://realpython.com/python-virtual-environments-a-primer/
+
+
+-------------------------------------------------------------------------------
+B3. Command-line programs with argparse (how cli.py works)
+-------------------------------------------------------------------------------
+  * VIDEO: How to USE PYTHON ARGPARSE (Beginner Guide) - Ferds the NetDev
+    https://www.youtube.com/watch?v=lNihhL1mV9I
+
+  * VIDEO: Argparse for CLI - Intermediate Python Programming p.3 - sentdex
+    https://www.youtube.com/watch?v=0twL6MXCLdQ
+
+  * Official argparse tutorial
+    https://docs.python.org/3/howto/argparse.html
+
+  * Real Python - Build Command-Line Interfaces With Python's argparse
+    https://realpython.com/command-line-interfaces-python-argparse/
+
+
+-------------------------------------------------------------------------------
+B4. Testing with pytest (the "tests" folder)
+-------------------------------------------------------------------------------
+  * VIDEO: Python pytest Tutorial: Beginner's Guide to Writing Simple &
+    Scalable Tests (CodeLucky)
+    https://www.youtube.com/watch?v=c5NxPksbLOc
+
+  * VIDEO: How To Write Unit Tests in Python - Pytest Tutorial (Imdad Codes)
+    https://www.youtube.com/watch?v=M9aJ3sBrbfk
+
+  * Official pytest - Get Started
+    https://docs.pytest.org/en/stable/getting-started.html
+
+  * Real Python - Effective Python Testing With pytest
+    https://realpython.com/pytest-python-testing/
+
+
+-------------------------------------------------------------------------------
+B5. Packaging (pyproject.toml, the "cti-extract" command) and PDFs
+-------------------------------------------------------------------------------
+  * Official Python Packaging tutorial
+    https://packaging.python.org/en/latest/tutorials/packaging-projects/
+
+  * pypdf documentation (how we read PDFs)
+    https://pypdf.readthedocs.io/en/stable/
+
+  * Corey Schafer's YouTube channel - great Python videos in general
+    https://www.youtube.com/@coreyms
+
+
+###############################################################################
+PART C - SIMILAR TOOLS + REAL REPORTS TO PRACTISE ON
+###############################################################################
+
+-------------------------------------------------------------------------------
+C1. Tools that do something similar (read their code to compare!)
+-------------------------------------------------------------------------------
+  * iocextract by InQuest - Python IOC extractor with defang support
+    https://github.com/InQuest/iocextract
+
+  * ioc-finder - another Python IOC finder
+    https://github.com/fhightower/ioc-finder
+
+  * VIDEO: Stop Manual Analysis: How to Automate IOC Extraction (SOC Lab)
+    (IT Pro Academy)
+    https://www.youtube.com/watch?v=P_5SfIOOXjk
+
+
+-------------------------------------------------------------------------------
+C2. Real threat reports to feed into CTI-Extractor
+-------------------------------------------------------------------------------
+  * CISA Cybersecurity Advisories - free, official, full of IOCs and
+    ATT&CK IDs. Perfect test material.
+    https://www.cisa.gov/news-events/cybersecurity-advisories
+
+  * Example we already tested (Scattered Spider):
+    https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a
+
+    Try:  cti-extract extract https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a -f md
+
+  * SANS white papers (deeper reading on CTI topics)
+    https://www.sans.org/white-papers/
+
+
+-------------------------------------------------------------------------------
+SUGGESTED LEARNING PATH (about 1 week, 1 hour per day)
+-------------------------------------------------------------------------------
+  Day 1  A1 videos - what CTI is
+  Day 2  A2 - IOCs + Pyramid of Pain
+  Day 3  A3 - MITRE ATT&CK; browse attack.mitre.org; open your Obsidian notes
+  Day 4  B1 - regex videos, then play on regex101 with patterns from ioc.py
+  Day 5  B2 + B3 - venv and argparse; read cli.py
+  Day 6  B4 - pytest; read the tests folder, run "python -m pytest -q"
+  Day 7  C2 - run CTI-Extractor on 3 CISA advisories and compare the
+         results with the report by eye. What did it miss? What was wrong?
