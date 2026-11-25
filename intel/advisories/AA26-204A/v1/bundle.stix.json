@@ -1,0 +1,1884 @@
+{
+  "type": "bundle",
+  "id": "bundle--62bf19ef-117e-5fa4-b1d0-632061eab237",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "CTI-Extractor",
+      "identity_class": "system"
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "report",
+      "id": "report--b9edba13-6c49-50ea-892f-9bf2255a140c",
+      "name": "AA26-204A: Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite",
+      "published": "2026-07-23T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--5dc0427f-63a5-55d0-9ab9-d50b0057e5db",
+        "indicator--3fb3ab36-559d-5f55-9d51-f2d91c5c3369",
+        "indicator--d52b3fb1-7fe9-55b2-a962-3413237a58ca",
+        "indicator--0ca41b30-d822-5b75-a257-00061259a86a",
+        "indicator--2fd85ffb-25bc-565f-8f7e-44f056c03ca1",
+        "indicator--0567c622-ccd2-5304-b22f-ee99fe28900a",
+        "indicator--7526c802-9a52-593b-8fe8-8c7672bf463a",
+        "indicator--ce5b88b0-7de8-50bb-9701-7c89162307a3",
+        "indicator--53f3ae6c-a7c3-5d3b-9570-6d7807877986",
+        "indicator--54becae3-d887-549a-b806-393d320babf9",
+        "indicator--d22b0bea-bcf9-5c22-a38a-1de98f0eb81d",
+        "indicator--35c4f27d-b6e3-54b0-999e-b5d9a3ef7d6d",
+        "indicator--43a95edf-c9ca-5f6b-a5cf-a7c5afd0a575",
+        "indicator--a4371b58-c5a9-5c59-8d96-0818d7fdda3d",
+        "indicator--45ef01a0-298f-56f0-8d60-712724dae742",
+        "indicator--1defbf11-9e8d-57ff-8e31-5e78221e3b27",
+        "indicator--986466f9-3a99-51be-89dc-64c766fea506",
+        "indicator--33bd8e24-97d0-56c7-bc1a-8700318fbbc1",
+        "indicator--28ae1efa-7625-55d9-87c7-4b4769090f35",
+        "indicator--cac35bb5-9d22-5ab9-86bc-1cfacc1d0f0f",
+        "indicator--02f5fb31-7962-54d0-93f6-aef821fc9b94",
+        "indicator--204a252d-3553-5f0f-bea7-44e258f9d779",
+        "indicator--cc28be86-182b-57be-833b-3286dd590b19",
+        "indicator--fd00f413-9168-5e02-80f9-7057eaee45bf",
+        "indicator--1004e68e-b90e-55c7-ac7b-fc1a7faecee6",
+        "indicator--4554490d-daa0-5a6e-b3c7-fbfc253978c3",
+        "indicator--d29c0164-ad39-5b97-9294-27b5085edf44",
+        "indicator--0d7ce425-8b36-5cb7-81d1-f35b72fc53df",
+        "indicator--00753a23-9da7-584c-8767-07142e6b8b4b",
+        "indicator--758e648e-cd19-57de-92b4-27f192f81d45",
+        "indicator--0749e7f3-01b2-5a44-bb39-4ab562159cd9",
+        "indicator--9f744446-c8b6-5a5a-92e1-83e174544999",
+        "indicator--bd8504d0-7367-5760-884e-c557534e43e2",
+        "indicator--80fb7a3f-7b1c-5205-9b13-a56d876a73c8",
+        "indicator--1fb326fe-d11c-5451-8d2b-dc86405318d7",
+        "indicator--c21e544f-872d-5525-828d-e6ee2741c872",
+        "indicator--1ffe4279-9c5b-5a5d-99a2-b7975a98cf22",
+        "indicator--35eae51c-e61f-526c-9cf2-ad3954dba090",
+        "indicator--38971d53-98aa-59f1-accc-436faf6a9513",
+        "indicator--08e4517b-0fc7-5b51-ab65-db67ffcaee96",
+        "indicator--ee480d1e-4e41-5fc8-ae11-51e4324c1a79",
+        "indicator--0b90d632-690b-5320-8d1e-3699a42d4f6b",
+        "indicator--4d155cac-30d5-5a8f-aa6b-a1dbcd928b85",
+        "indicator--d89861e8-dbb6-5bb0-99f1-90ef1103d706",
+        "indicator--dfd20095-bdd8-5994-8eda-4a375541f144",
+        "indicator--e84b4d0f-7b7e-595c-90ca-bdd810740a95",
+        "indicator--46178c63-5da3-5975-abde-c958fb29fc28",
+        "indicator--8717b50c-67d2-5705-8f37-dd11dd798daa",
+        "indicator--99ae87cb-50ba-51fc-be8c-a125825f6f13",
+        "indicator--13491363-93f0-58b6-aa7c-3602b494ffb0",
+        "indicator--2c814bd4-ce46-593a-82eb-613337fabf84",
+        "indicator--1b499ce6-a5af-5395-9500-886ef8afb316",
+        "indicator--4a221b49-6fc3-5006-9927-ea8403f6c753",
+        "indicator--8ed9e189-05e5-5c41-b866-b85524570621",
+        "vulnerability--f11f760a-a35d-50a1-8300-b9eb2c899ef8",
+        "attack-pattern--97c30f86-cc96-512c-8cc5-99335a64cfe9",
+        "attack-pattern--0958b85c-c58f-5806-84eb-4fd0d1be278f",
+        "attack-pattern--d509a7b7-c44e-5163-9a27-b79f56d29d23",
+        "attack-pattern--b3608020-ad0a-5953-954d-a9d9db81d60f",
+        "attack-pattern--c80eb724-7627-5a6f-84d0-173b2a49d61b",
+        "attack-pattern--c2676b93-8ce6-509e-a447-2776f8ad7175",
+        "attack-pattern--c8447352-4e74-5f7a-958d-ca89b9991d8b",
+        "attack-pattern--f4a4eebb-2840-5643-b378-4f7a5fe0f547",
+        "attack-pattern--77e3376c-b11c-5efb-9582-0281664062ad",
+        "attack-pattern--19ea9e8b-7770-57c0-99d9-aa37481e71a1",
+        "attack-pattern--7f0820c2-f76b-5224-9999-dc61dd6e9755",
+        "attack-pattern--21612265-1fe9-5c80-8031-4732c2a93ebf",
+        "attack-pattern--186a9775-c2f7-5ddd-a234-21e275ba15bf",
+        "attack-pattern--eb262323-2d49-5dbb-86ec-56060c4ae29f",
+        "attack-pattern--ddd598cb-22f3-586b-b07b-5b6596bd0650",
+        "attack-pattern--49a91005-565c-53a6-923f-a24745e9cc36",
+        "attack-pattern--a7c89060-a8f8-5c5a-b6cf-a57e5f56fa6b",
+        "attack-pattern--881cfdc6-03fc-56de-949b-6734ece87fe9",
+        "attack-pattern--690a7edb-d76e-5883-8266-5cd45e9191bf",
+        "attack-pattern--cf3e797b-25ce-55da-926c-8f35dbea6125",
+        "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+        "attack-pattern--793e7704-e2d6-5186-be97-2fdc3d3407bb",
+        "attack-pattern--56c76776-7cc3-5c97-a215-fbc330248010",
+        "attack-pattern--173cad4f-3ad8-56d7-96fa-96f45204bed2",
+        "attack-pattern--d970b8b8-ffbe-5797-ac49-327d565964b1",
+        "attack-pattern--43654236-2b40-56f6-a2a3-f17d26e22b85",
+        "attack-pattern--4c73c50f-2f19-58c9-95db-f69d762acb60",
+        "attack-pattern--6897f166-34e2-507c-b5f7-9100b58150d9",
+        "attack-pattern--c909180e-920d-5797-9de6-47eae17e700b",
+        "attack-pattern--e9e13cef-8ca0-5ce1-9bb5-899452d93ac6",
+        "attack-pattern--ea42e5c3-bfd6-5533-99a4-fa195a560e8e",
+        "attack-pattern--81ae534d-2674-5ad2-94c3-a163adf56983",
+        "attack-pattern--aa25ed42-4809-5b2e-878d-40dd33c3d124",
+        "attack-pattern--88349a35-740c-52e5-89d7-167ad7b6c52f",
+        "attack-pattern--e2ce6fb3-cad8-5017-aef3-722e929471ce",
+        "attack-pattern--7f966807-192c-5f2b-aeb9-76b5360faf3f",
+        "attack-pattern--0f0385a5-c000-54b5-8012-227d2036640a",
+        "attack-pattern--d93b8b12-eeb3-5679-8141-1ee103071b00",
+        "attack-pattern--5746effc-8349-5451-b708-e170e4bb461b",
+        "attack-pattern--a95680ab-04cc-5567-a840-f9f3dde72ec0",
+        "tool--cb2468cd-1152-58b3-9b05-b432341b9fd2"
+      ],
+      "labels": [
+        "version:1"
+      ],
+      "external_references": [
+        {
+          "source_name": "cisa",
+          "external_id": "AA26-204A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--5dc0427f-63a5-55d0-9ab9-d50b0057e5db",
+      "name": "zmailanalytics.com",
+      "pattern": "[domain-name:value = 'zmailanalytics.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--3fb3ab36-559d-5f55-9d51-f2d91c5c3369",
+      "name": "zimbra-metadata.com",
+      "pattern": "[domain-name:value = 'zimbra-metadata.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--d52b3fb1-7fe9-55b2-a962-3413237a58ca",
+      "name": "analyticemailmeter.com",
+      "pattern": "[domain-name:value = 'analyticemailmeter.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--0ca41b30-d822-5b75-a257-00061259a86a",
+      "name": "emailanalytics.com.ua",
+      "pattern": "[domain-name:value = 'emailanalytics.com.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--2fd85ffb-25bc-565f-8f7e-44f056c03ca1",
+      "name": "mailnalysis.com",
+      "pattern": "[domain-name:value = 'mailnalysis.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--0567c622-ccd2-5304-b22f-ee99fe28900a",
+      "name": "zimbrastat.com",
+      "pattern": "[domain-name:value = 'zimbrastat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--7526c802-9a52-593b-8fe8-8c7672bf463a",
+      "name": "zimbrasoft.com.ua",
+      "pattern": "[domain-name:value = 'zimbrasoft.com.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--ce5b88b0-7de8-50bb-9701-7c89162307a3",
+      "name": "synacorzimbra.nl",
+      "pattern": "[domain-name:value = 'synacorzimbra.nl']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--53f3ae6c-a7c3-5d3b-9570-6d7807877986",
+      "name": "istc-cloud.com",
+      "pattern": "[domain-name:value = 'istc-cloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--54becae3-d887-549a-b806-393d320babf9",
+      "name": "i.zmailanalytics.com",
+      "pattern": "[domain-name:value = 'i.zmailanalytics.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--d22b0bea-bcf9-5c22-a38a-1de98f0eb81d",
+      "name": "i.zimbra-metadata.com",
+      "pattern": "[domain-name:value = 'i.zimbra-metadata.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--35c4f27d-b6e3-54b0-999e-b5d9a3ef7d6d",
+      "name": "i.analyticemailmeter.com",
+      "pattern": "[domain-name:value = 'i.analyticemailmeter.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--43a95edf-c9ca-5f6b-a5cf-a7c5afd0a575",
+      "name": "i.emailanalytics.com.ua",
+      "pattern": "[domain-name:value = 'i.emailanalytics.com.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--a4371b58-c5a9-5c59-8d96-0818d7fdda3d",
+      "name": "i.mailnalysis.com",
+      "pattern": "[domain-name:value = 'i.mailnalysis.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--45ef01a0-298f-56f0-8d60-712724dae742",
+      "name": "i.zimbrastat.com",
+      "pattern": "[domain-name:value = 'i.zimbrastat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--1defbf11-9e8d-57ff-8e31-5e78221e3b27",
+      "name": "i.zimbrasoft.com.ua",
+      "pattern": "[domain-name:value = 'i.zimbrasoft.com.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--986466f9-3a99-51be-89dc-64c766fea506",
+      "name": "i.synacorzimbra.nl",
+      "pattern": "[domain-name:value = 'i.synacorzimbra.nl']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--33bd8e24-97d0-56c7-bc1a-8700318fbbc1",
+      "name": "i.istc-cloud.com",
+      "pattern": "[domain-name:value = 'i.istc-cloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--28ae1efa-7625-55d9-87c7-4b4769090f35",
+      "name": "proton.me",
+      "pattern": "[domain-name:value = 'proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--cac35bb5-9d22-5ab9-86bc-1cfacc1d0f0f",
+      "name": "buildandconsulting.com",
+      "pattern": "[domain-name:value = 'buildandconsulting.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--02f5fb31-7962-54d0-93f6-aef821fc9b94",
+      "name": "pinmx.net",
+      "pattern": "[domain-name:value = 'pinmx.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--204a252d-3553-5f0f-bea7-44e258f9d779",
+      "name": "isofts.kiev.ua",
+      "pattern": "[domain-name:value = 'isofts.kiev.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--cc28be86-182b-57be-833b-3286dd590b19",
+      "name": "navs.edu.ua",
+      "pattern": "[domain-name:value = 'navs.edu.ua']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--fd00f413-9168-5e02-80f9-7057eaee45bf",
+      "name": "216.252.238.104",
+      "pattern": "[ipv4-addr:value = '216.252.238.104']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--1004e68e-b90e-55c7-ac7b-fc1a7faecee6",
+      "name": "216.252.238.18",
+      "pattern": "[ipv4-addr:value = '216.252.238.18']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--4554490d-daa0-5a6e-b3c7-fbfc253978c3",
+      "name": "37.120.247.228",
+      "pattern": "[ipv4-addr:value = '37.120.247.228']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--d29c0164-ad39-5b97-9294-27b5085edf44",
+      "name": "185.86.79.95",
+      "pattern": "[ipv4-addr:value = '185.86.79.95']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--0d7ce425-8b36-5cb7-81d1-f35b72fc53df",
+      "name": "104.248.134.194",
+      "pattern": "[ipv4-addr:value = '104.248.134.194']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--00753a23-9da7-584c-8767-07142e6b8b4b",
+      "name": "64.226.124.190",
+      "pattern": "[ipv4-addr:value = '64.226.124.190']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--758e648e-cd19-57de-92b4-27f192f81d45",
+      "name": "193.238.152.66",
+      "pattern": "[ipv4-addr:value = '193.238.152.66']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--0749e7f3-01b2-5a44-bb39-4ab562159cd9",
+      "name": "216.252.238.64",
+      "pattern": "[ipv4-addr:value = '216.252.238.64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--9f744446-c8b6-5a5a-92e1-83e174544999",
+      "name": "194.156.103.193",
+      "pattern": "[ipv4-addr:value = '194.156.103.193']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--bd8504d0-7367-5760-884e-c557534e43e2",
+      "name": "ivanka.zurabishvili@proton.me",
+      "pattern": "[email-addr:value = 'ivanka.zurabishvili@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--80fb7a3f-7b1c-5205-9b13-a56d876a73c8",
+      "name": "zmul1@buildandconsulting.com",
+      "pattern": "[email-addr:value = 'zmul1@buildandconsulting.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--1fb326fe-d11c-5451-8d2b-dc86405318d7",
+      "name": "garrysmithme@pinmx.net",
+      "pattern": "[email-addr:value = 'garrysmithme@pinmx.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--c21e544f-872d-5525-828d-e6ee2741c872",
+      "name": "hostingclient@pinmx.net",
+      "pattern": "[email-addr:value = 'hostingclient@pinmx.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--1ffe4279-9c5b-5a5d-99a2-b7975a98cf22",
+      "name": "c.laurent.ejfa@proton.me",
+      "pattern": "[email-addr:value = 'c.laurent.ejfa@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--35eae51c-e61f-526c-9cf2-ad3954dba090",
+      "name": "j.moreau.epsc@proton.me",
+      "pattern": "[email-addr:value = 'j.moreau.epsc@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--38971d53-98aa-59f1-accc-436faf6a9513",
+      "name": "liberty.insights@proton.me",
+      "pattern": "[email-addr:value = 'liberty.insights@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--08e4517b-0fc7-5b51-ab65-db67ffcaee96",
+      "name": "2e4f314bc9943cab5005d6fde0b271c74d47bc9d",
+      "pattern": "[file:hashes.'SHA-1' = '2e4f314bc9943cab5005d6fde0b271c74d47bc9d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--ee480d1e-4e41-5fc8-ae11-51e4324c1a79",
+      "name": "50a87d926621dd06389ba50d86e0ff574ed713a8",
+      "pattern": "[file:hashes.'SHA-1' = '50a87d926621dd06389ba50d86e0ff574ed713a8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--0b90d632-690b-5320-8d1e-3699a42d4f6b",
+      "name": "c5a72420e7bb308d078e62128430897f82194c95",
+      "pattern": "[file:hashes.'SHA-1' = 'c5a72420e7bb308d078e62128430897f82194c95']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--4d155cac-30d5-5a8f-aa6b-a1dbcd928b85",
+      "name": "8959c4d29e29f02ea94ea8bb21c8df2594c5549d",
+      "pattern": "[file:hashes.'SHA-1' = '8959c4d29e29f02ea94ea8bb21c8df2594c5549d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--d89861e8-dbb6-5bb0-99f1-90ef1103d706",
+      "name": "62eb76432597694edb01c1fe57aab0cfe03a7178",
+      "pattern": "[file:hashes.'SHA-1' = '62eb76432597694edb01c1fe57aab0cfe03a7178']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--dfd20095-bdd8-5994-8eda-4a375541f144",
+      "name": "cddf5c3be1e07f28140aed165b929bf2d614922a",
+      "pattern": "[file:hashes.'SHA-1' = 'cddf5c3be1e07f28140aed165b929bf2d614922a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--e84b4d0f-7b7e-595c-90ca-bdd810740a95",
+      "name": "18b3ad442ce73cc8656d51d75bbd7c855f2cb7e8",
+      "pattern": "[file:hashes.'SHA-1' = '18b3ad442ce73cc8656d51d75bbd7c855f2cb7e8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--46178c63-5da3-5975-abde-c958fb29fc28",
+      "name": "1b25041ececf2457eef0270fc1d785cec8ec9ded",
+      "pattern": "[file:hashes.'SHA-1' = '1b25041ececf2457eef0270fc1d785cec8ec9ded']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--8717b50c-67d2-5705-8f37-dd11dd798daa",
+      "name": "e4fe6466a4f9a4249fe330651e914e45bbdca44a",
+      "pattern": "[file:hashes.'SHA-1' = 'e4fe6466a4f9a4249fe330651e914e45bbdca44a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--99ae87cb-50ba-51fc-be8c-a125825f6f13",
+      "name": "b6b77c9a455225d525834a403ca9ef5481ed0447",
+      "pattern": "[file:hashes.'SHA-1' = 'b6b77c9a455225d525834a403ca9ef5481ed0447']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--13491363-93f0-58b6-aa7c-3602b494ffb0",
+      "name": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+      "pattern": "[file:hashes.'SHA-256' = 'ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--2c814bd4-ce46-593a-82eb-613337fabf84",
+      "name": "98df604ecc57f884a2e6ce3266a0013ad64455cac48442c2312cfa4765007aaf",
+      "pattern": "[file:hashes.'SHA-256' = '98df604ecc57f884a2e6ce3266a0013ad64455cac48442c2312cfa4765007aaf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--1b499ce6-a5af-5395-9500-886ef8afb316",
+      "name": "60db9abae75cd8ccc49dd7ea5feb41677566dcd442f12ebc5745ffd2810fb874",
+      "pattern": "[file:hashes.'SHA-256' = '60db9abae75cd8ccc49dd7ea5feb41677566dcd442f12ebc5745ffd2810fb874']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--4a221b49-6fc3-5006-9927-ea8403f6c753",
+      "name": "b1f5beb1175fc5c7d1806a2f0d900eb124c54f0286c5c52b66eea7a6633adb1d",
+      "pattern": "[file:hashes.'SHA-256' = 'b1f5beb1175fc5c7d1806a2f0d900eb124c54f0286c5c52b66eea7a6633adb1d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--8ed9e189-05e5-5c41-b866-b85524570621",
+      "name": "1517b3caa495f6c4e832df9c75fc94667e3c233773f7fa4e056d5e30e5ead760",
+      "pattern": "[file:hashes.'SHA-256' = '1517b3caa495f6c4e832df9c75fc94667e3c233773f7fa4e056d5e30e5ead760']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-23T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "vulnerability",
+      "id": "vulnerability--f11f760a-a35d-50a1-8300-b9eb2c899ef8",
+      "name": "CVE-2025-66376",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-66376"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--97c30f86-cc96-512c-8cc5-99335a64cfe9",
+      "name": "Command Obfuscation",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.010",
+          "url": "https://attack.mitre.org/techniques/T1027/010/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--0958b85c-c58f-5806-84eb-4fd0d1be278f",
+      "name": "Encrypted/Encoded File",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.013",
+          "url": "https://attack.mitre.org/techniques/T1027/013/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--d509a7b7-c44e-5163-9a27-b79f56d29d23",
+      "name": "SVG Smuggling",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.017",
+          "url": "https://attack.mitre.org/techniques/T1027/017/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--b3608020-ad0a-5953-954d-a9d9db81d60f",
+      "name": "Masquerading",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036",
+          "url": "https://attack.mitre.org/techniques/T1036/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c80eb724-7627-5a6f-84d0-173b2a49d61b",
+      "name": "Exfiltration Over Alternative Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exfiltration"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1048",
+          "url": "https://attack.mitre.org/techniques/T1048/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c2676b93-8ce6-509e-a447-2776f8ad7175",
+      "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exfiltration"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1048.002",
+          "url": "https://attack.mitre.org/techniques/T1048/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c8447352-4e74-5f7a-958d-ca89b9991d8b",
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exfiltration"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1048.003",
+          "url": "https://attack.mitre.org/techniques/T1048/003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--f4a4eebb-2840-5643-b378-4f7a5fe0f547",
+      "name": "Remote Data Staging",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1074.002",
+          "url": "https://attack.mitre.org/techniques/T1074/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--77e3376c-b11c-5efb-9582-0281664062ad",
+      "name": "Valid Accounts",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1078",
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--19ea9e8b-7770-57c0-99d9-aa37481e71a1",
+      "name": "Account Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1087",
+          "url": "https://attack.mitre.org/techniques/T1087/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7f0820c2-f76b-5224-9999-dc61dd6e9755",
+      "name": "Account Manipulation",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1098",
+          "url": "https://attack.mitre.org/techniques/T1098/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--21612265-1fe9-5c80-8031-4732c2a93ebf",
+      "name": "Brute Force",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110",
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--186a9775-c2f7-5ddd-a234-21e275ba15bf",
+      "name": "Password Spraying",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110.003",
+          "url": "https://attack.mitre.org/techniques/T1110/003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--eb262323-2d49-5dbb-86ec-56060c4ae29f",
+      "name": "Email Collection",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1114",
+          "url": "https://attack.mitre.org/techniques/T1114/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--ddd598cb-22f3-586b-b07b-5b6596bd0650",
+      "name": "Remote Email Collection",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1114.002",
+          "url": "https://attack.mitre.org/techniques/T1114/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--49a91005-565c-53a6-923f-a24745e9cc36",
+      "name": "Automated Collection",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1119",
+          "url": "https://attack.mitre.org/techniques/T1119/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--a7c89060-a8f8-5c5a-b6cf-a57e5f56fa6b",
+      "name": "Browser Session Hijacking",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1185",
+          "url": "https://attack.mitre.org/techniques/T1185/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--881cfdc6-03fc-56de-949b-6734ece87fe9",
+      "name": "Trusted Relationship",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1199",
+          "url": "https://attack.mitre.org/techniques/T1199/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--690a7edb-d76e-5883-8266-5cd45e9191bf",
+      "name": "Exploitation for Client Execution",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1203",
+          "url": "https://attack.mitre.org/techniques/T1203/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--cf3e797b-25ce-55da-926c-8f35dbea6125",
+      "name": "Web Session Cookie",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "lateral-movement"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1550.004",
+          "url": "https://attack.mitre.org/techniques/T1550/004/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+      "name": "Multi-Factor Authentication",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "defense-impairment"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1556.006",
+          "url": "https://attack.mitre.org/techniques/T1556/006/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--793e7704-e2d6-5186-be97-2fdc3d3407bb",
+      "name": "Adversary-in-the-Middle",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1557",
+          "url": "https://attack.mitre.org/techniques/T1557/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--56c76776-7cc3-5c97-a215-fbc330248010",
+      "name": "Archive Collected Data",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1560",
+          "url": "https://attack.mitre.org/techniques/T1560/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--173cad4f-3ad8-56d7-96fa-96f45204bed2",
+      "name": "Phishing",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566",
+          "url": "https://attack.mitre.org/techniques/T1566/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--d970b8b8-ffbe-5797-ac49-327d565964b1",
+      "name": "Acquire Infrastructure",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583",
+          "url": "https://attack.mitre.org/techniques/T1583/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--43654236-2b40-56f6-a2a3-f17d26e22b85",
+      "name": "Virtual Private Server",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003",
+          "url": "https://attack.mitre.org/techniques/T1583/003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--4c73c50f-2f19-58c9-95db-f69d762acb60",
+      "name": "Develop Capabilities",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1587",
+          "url": "https://attack.mitre.org/techniques/T1587/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--6897f166-34e2-507c-b5f7-9100b58150d9",
+      "name": "Malware",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1587.001",
+          "url": "https://attack.mitre.org/techniques/T1587/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c909180e-920d-5797-9de6-47eae17e700b",
+      "name": "Exploits",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1587.004",
+          "url": "https://attack.mitre.org/techniques/T1587/004/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--e9e13cef-8ca0-5ce1-9bb5-899452d93ac6",
+      "name": "Tool",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.002",
+          "url": "https://attack.mitre.org/techniques/T1588/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--ea42e5c3-bfd6-5533-99a4-fa195a560e8e",
+      "name": "Artificial Intelligence",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.007",
+          "url": "https://attack.mitre.org/techniques/T1588/007/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--81ae534d-2674-5ad2-94c3-a163adf56983",
+      "name": "Credentials",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589.001",
+          "url": "https://attack.mitre.org/techniques/T1589/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--aa25ed42-4809-5b2e-878d-40dd33c3d124",
+      "name": "Email Addresses",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589.002",
+          "url": "https://attack.mitre.org/techniques/T1589/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--88349a35-740c-52e5-89d7-167ad7b6c52f",
+      "name": "Search Open Websites/Domains",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1593",
+          "url": "https://attack.mitre.org/techniques/T1593/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--e2ce6fb3-cad8-5017-aef3-722e929471ce",
+      "name": "Active Scanning",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1595",
+          "url": "https://attack.mitre.org/techniques/T1595/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7f966807-192c-5f2b-aeb9-76b5360faf3f",
+      "name": "Scan Databases",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1596.005",
+          "url": "https://attack.mitre.org/techniques/T1596/005/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--0f0385a5-c000-54b5-8012-227d2036640a",
+      "name": "Search Closed Sources",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1597",
+          "url": "https://attack.mitre.org/techniques/T1597/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--d93b8b12-eeb3-5679-8141-1ee103071b00",
+      "name": "Purchase Technical Data",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1597.002",
+          "url": "https://attack.mitre.org/techniques/T1597/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--5746effc-8349-5451-b708-e170e4bb461b",
+      "name": "Stage Capabilities",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1608",
+          "url": "https://attack.mitre.org/techniques/T1608/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--a95680ab-04cc-5567-a840-f9f3dde72ec0",
+      "name": "Social Engineering",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1684",
+          "url": "https://attack.mitre.org/techniques/T1684/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-23T12:00:00.000Z",
+      "modified": "2026-07-23T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "tool",
+      "id": "tool--cb2468cd-1152-58b3-9b05-b432341b9fd2",
+      "name": "evilginx2",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "S9003"
+        }
+      ]
+    }
+  ]
+}

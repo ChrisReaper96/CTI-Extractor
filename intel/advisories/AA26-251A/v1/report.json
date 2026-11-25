@@ -1,0 +1,28 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "z.ai",
+      "count": 7,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1583",
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": []
+}

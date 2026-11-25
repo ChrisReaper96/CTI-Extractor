@@ -1,0 +1,776 @@
+{
+  "type": "bundle",
+  "id": "bundle--b08ba1a7-2ca7-5287-9937-5ff3d6981692",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "CTI-Extractor",
+      "identity_class": "system"
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "report",
+      "id": "report--75a6cb3b-0628-58c9-ab8b-dbf2acbe045e",
+      "name": "AA26-237A: A Tale of Two SOCs: Insights From Two Red Team Assessments",
+      "published": "2026-08-25T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--ff17480e-065d-5ab9-af48-268ac5784095",
+        "indicator--b5709fc0-7a15-500c-bf06-4cd5e1fcbdc3",
+        "attack-pattern--7ede88cb-216d-58e8-acc9-6f229c081e1e",
+        "attack-pattern--f3251c77-3070-5579-bd73-d2b1788a1a8b",
+        "attack-pattern--29b7228c-2ba7-5ed1-90a7-6e7e356689c0",
+        "attack-pattern--0e2bf097-4414-5439-83d7-596fbe84ef00",
+        "attack-pattern--80e4664f-d214-51d6-98e9-753893a5fb71",
+        "attack-pattern--bf891a33-675b-51e8-8496-71921ab9aa31",
+        "attack-pattern--c0732530-4288-5349-b62d-dff0a3d80328",
+        "attack-pattern--6a2facde-901e-598b-975d-7f0b0499e0a3",
+        "attack-pattern--25d7fe1e-1739-52ef-9172-808235afcec9",
+        "attack-pattern--3a425d01-4d49-5560-a383-6e01a0baed17",
+        "attack-pattern--62ddee7a-66de-5c4a-b414-0ccaa4d6a4d9",
+        "attack-pattern--c49ca44f-316c-5fea-88a3-cefb4e26f9ff",
+        "attack-pattern--eb262323-2d49-5dbb-86ec-56060c4ae29f",
+        "attack-pattern--62bed777-91e9-528f-be61-b8c44d91f98c",
+        "attack-pattern--5c00dc81-4fa2-586b-918e-1441d01c77cd",
+        "attack-pattern--c1f83892-a121-5b89-a9e4-13dd0216d57d",
+        "attack-pattern--84188f8f-328c-5310-8960-b3716c253a0c",
+        "attack-pattern--151bed47-2573-52ee-b91d-9a439ec39cb6",
+        "attack-pattern--c916a730-18c1-531e-988a-72f4ab856046",
+        "attack-pattern--85a4771c-a24f-50e5-8350-2bfe89888cb4",
+        "attack-pattern--462c4b6f-4d90-5925-a652-a4baf1ac64cc",
+        "attack-pattern--28218faa-070f-5fb2-8315-b22e54a8b5e7",
+        "attack-pattern--173cad4f-3ad8-56d7-96fa-96f45204bed2",
+        "attack-pattern--e9e13cef-8ca0-5ce1-9bb5-899452d93ac6",
+        "attack-pattern--81ae534d-2674-5ad2-94c3-a163adf56983",
+        "attack-pattern--aa25ed42-4809-5b2e-878d-40dd33c3d124",
+        "attack-pattern--0a0c771e-5ac6-5256-882a-16eb4ba709b3",
+        "attack-pattern--c0e5b080-d4b7-56b9-890f-df0c1a5aa3e9",
+        "tool--895720f1-3fdd-57d4-a377-6cdf9427282a",
+        "tool--dd2ec2ed-7e5b-5ad7-95cc-f6fae7ebfb05",
+        "tool--37e273ce-e62e-57e2-a621-f3ba7c2f214b"
+      ],
+      "labels": [
+        "version:1"
+      ],
+      "external_references": [
+        {
+          "source_name": "cisa",
+          "external_id": "AA26-237A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--ff17480e-065d-5ab9-af48-268ac5784095",
+      "name": "https://portal.azure.com",
+      "pattern": "[url:value = 'https://portal.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-25T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--b5709fc0-7a15-500c-bf06-4cd5e1fcbdc3",
+      "name": "portal.azure.com",
+      "pattern": "[domain-name:value = 'portal.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-25T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7ede88cb-216d-58e8-acc9-6f229c081e1e",
+      "name": "OS Credential Dumping",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1003",
+          "url": "https://attack.mitre.org/techniques/T1003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--f3251c77-3070-5579-bd73-d2b1788a1a8b",
+      "name": "DCSync",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1003.006",
+          "url": "https://attack.mitre.org/techniques/T1003/006/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--29b7228c-2ba7-5ed1-90a7-6e7e356689c0",
+      "name": "Remote System Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1018",
+          "url": "https://attack.mitre.org/techniques/T1018/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--0e2bf097-4414-5439-83d7-596fbe84ef00",
+      "name": "Remote Desktop Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "lateral-movement"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1021.001",
+          "url": "https://attack.mitre.org/techniques/T1021/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--80e4664f-d214-51d6-98e9-753893a5fb71",
+      "name": "SSH",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "lateral-movement"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1021.004",
+          "url": "https://attack.mitre.org/techniques/T1021/004/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--bf891a33-675b-51e8-8496-71921ab9aa31",
+      "name": "System Owner/User Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1033",
+          "url": "https://attack.mitre.org/techniques/T1033/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c0732530-4288-5349-b62d-dff0a3d80328",
+      "name": "Keylogging",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1056.001",
+          "url": "https://attack.mitre.org/techniques/T1056/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--6a2facde-901e-598b-975d-7f0b0499e0a3",
+      "name": "PowerShell",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059.001",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--25d7fe1e-1739-52ef-9172-808235afcec9",
+      "name": "Domain Groups",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1069.002",
+          "url": "https://attack.mitre.org/techniques/T1069/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--3a425d01-4d49-5560-a383-6e01a0baed17",
+      "name": "Domain Account",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1087.002",
+          "url": "https://attack.mitre.org/techniques/T1087/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--62ddee7a-66de-5c4a-b414-0ccaa4d6a4d9",
+      "name": "Internal Proxy",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1090.001",
+          "url": "https://attack.mitre.org/techniques/T1090/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c49ca44f-316c-5fea-88a3-cefb4e26f9ff",
+      "name": "Screen Capture",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1113",
+          "url": "https://attack.mitre.org/techniques/T1113/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--eb262323-2d49-5dbb-86ec-56060c4ae29f",
+      "name": "Email Collection",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1114",
+          "url": "https://attack.mitre.org/techniques/T1114/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--62bed777-91e9-528f-be61-b8c44d91f98c",
+      "name": "Domain Account",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1136.002",
+          "url": "https://attack.mitre.org/techniques/T1136/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--5c00dc81-4fa2-586b-918e-1441d01c77cd",
+      "name": "User Execution",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204",
+          "url": "https://attack.mitre.org/techniques/T1204/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c1f83892-a121-5b89-a9e4-13dd0216d57d",
+      "name": "Messaging Applications",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1213.005",
+          "url": "https://attack.mitre.org/techniques/T1213/005/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--84188f8f-328c-5310-8960-b3716c253a0c",
+      "name": "Cloud Service Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1526",
+          "url": "https://attack.mitre.org/techniques/T1526/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--151bed47-2573-52ee-b91d-9a439ec39cb6",
+      "name": "Application Access Token",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "lateral-movement"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1550.001",
+          "url": "https://attack.mitre.org/techniques/T1550/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c916a730-18c1-531e-988a-72f4ab856046",
+      "name": "Unsecured Credentials",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1552",
+          "url": "https://attack.mitre.org/techniques/T1552/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--85a4771c-a24f-50e5-8350-2bfe89888cb4",
+      "name": "Credentials In Files",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1552.001",
+          "url": "https://attack.mitre.org/techniques/T1552/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--462c4b6f-4d90-5925-a652-a4baf1ac64cc",
+      "name": "Conditional Access Policies",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "defense-impairment"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1556.009",
+          "url": "https://attack.mitre.org/techniques/T1556/009/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--28218faa-070f-5fb2-8315-b22e54a8b5e7",
+      "name": "Steal or Forge Kerberos Tickets",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1558",
+          "url": "https://attack.mitre.org/techniques/T1558/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--173cad4f-3ad8-56d7-96fa-96f45204bed2",
+      "name": "Phishing",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566",
+          "url": "https://attack.mitre.org/techniques/T1566/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--e9e13cef-8ca0-5ce1-9bb5-899452d93ac6",
+      "name": "Tool",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.002",
+          "url": "https://attack.mitre.org/techniques/T1588/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--81ae534d-2674-5ad2-94c3-a163adf56983",
+      "name": "Credentials",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589.001",
+          "url": "https://attack.mitre.org/techniques/T1589/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--aa25ed42-4809-5b2e-878d-40dd33c3d124",
+      "name": "Email Addresses",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589.002",
+          "url": "https://attack.mitre.org/techniques/T1589/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--0a0c771e-5ac6-5256-882a-16eb4ba709b3",
+      "name": "Group Policy Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1615",
+          "url": "https://attack.mitre.org/techniques/T1615/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c0e5b080-d4b7-56b9-890f-df0c1a5aa3e9",
+      "name": "Steal or Forge Authentication Certificates",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1649",
+          "url": "https://attack.mitre.org/techniques/T1649/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "tool",
+      "id": "tool--895720f1-3fdd-57d4-a377-6cdf9427282a",
+      "name": "BloodHound",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "S0521"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "tool",
+      "id": "tool--dd2ec2ed-7e5b-5ad7-95cc-f6fae7ebfb05",
+      "name": "Rubeus",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "S1071"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-25T12:00:00.000Z",
+      "modified": "2026-08-25T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "tool",
+      "id": "tool--37e273ce-e62e-57e2-a621-f3ba7c2f214b",
+      "name": "ROADTools",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "S0684"
+        }
+      ]
+    }
+  ]
+}

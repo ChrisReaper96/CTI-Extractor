@@ -72,6 +72,8 @@ def load_ground_truth(path: str | Path) -> dict[str, set[str]]:
         if otype == "indicator" and obj.get("pattern_type", "stix") == "stix":
             for path_expr, value in _COMPARISON.findall(obj.get("pattern", "")):
                 kind = _PATTERN_TYPES.get(path_expr.lower())
+                if kind == "url" and "://" not in value:
+                    kind = "domain"  # CISA files bare hostnames under url:value
                 if kind:
                     truth[kind].add(_normalise(kind, value))
         elif otype == "vulnerability":

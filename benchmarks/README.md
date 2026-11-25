@@ -34,7 +34,7 @@ ATT&CK IDs in the ground truth are mapped to their current IDs.
 | Development | before | 50.3% | 100% | 50.0% | 100% |
 | Development | after | 84.9% | 100% | 52.9% | 100% |
 | **Held-out** | before | 55.3% | 99.2% | 67.6% | 98.6% |
-| **Held-out** | after | **63.2%** | **99.2%** | **70.0%** | **100%** |
+| **Held-out** | after | **63.4%** | **99.4%** | **70.0%** | **100%** |
 
 "before" = the initial commit's extraction code, scored by the same evaluator on the
 same ATT&CK data. Full per-advisory detail is in `results/`.
@@ -50,6 +50,13 @@ same ATT&CK data. Full per-advisory detail is in `results/`.
    by explicit ID (e.g. T1078 in AA24-131A).
 3. **The development-set gain is optimistic.** The benign-domain list was written after
    seeing those pages. The held-out gain (+7.9 points) is the honest estimate.
-4. Known remaining errors (not fixed, to keep the held-out set clean): webmail
+4. Two general fixes were made after the held-out run, found on LIVE advisories
+   (not on the held-out set): `.onion` domains and DNS service labels such as
+   `_msdcs`. The evaluator also now treats a CISA `url:value` without a scheme as a
+   domain (CISA files bare hostnames there). Held-out moved 63.2% -> 63.4%.
+5. CISA ground-truth errors seen so far: AA26-281A lists script filenames
+   (`back.pl`, `bbscan.py`, `dirmap.py`) as domain IOCs. We count those as misses
+   and do not edit the ground truth.
+6. Known remaining errors (not fixed, to keep the held-out set clean): webmail
    provider domains taken from attacker emails (gmail.com, proton.me), 127.0.0.1
    counted as an IOC, and reference links in reports that never defang.

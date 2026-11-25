@@ -1,0 +1,137 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a",
+  "indicators": [
+    {
+      "type": "url",
+      "value": "https://www.siemens.com/cert",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "www.siemens.com",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "siemens.com",
+      "count": 3,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "productcert@siemens.com",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "services.automation@siemens.com",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 3,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1556.006",
+      "name": "Multi-Factor Authentication",
+      "tactics": [
+        "defense-impairment",
+        "persistence",
+        "credential-access"
+      ],
+      "count": 2,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1587",
+      "name": "Develop Capabilities",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1587.004",
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1596.005",
+      "name": "Scan Databases",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": []
+}

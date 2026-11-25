@@ -1,0 +1,631 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+  "indicators": [
+    {
+      "type": "ipv4",
+      "value": "104.26.2.223",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "140.82.114.4",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.199.108.133",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "77.37.49.40",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "173.194.194.94",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "167.235.225.149",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "5.255.11.134",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "88.119.167.239",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "37.10.71.188",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "07353237350c35d6dc2c8f143b649cd07c71f62b",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "b498a2683640c983bb069fa2ea9e67cef4a3797d",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "bbfed53e3bb1f306f4da97d995cf4ae5b73ad081",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "d711a5af5aed48a3b36b98f4fcf52809aebef7a2",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "921df888aaabcd828a3723f4c9f5fe8b8379c6b7067d16b2ea10152300417eae",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "6c1d36df94ebe367823e73ba33cfb4f40756a5e8ee1e30e8f0ae55d47e220a6a",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "e79608cf1d6b51324c14bef8883054c1238ed5f080222cc464810e6e14adc346",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "327b8b61eb446cc4f710771e44484f62b804ae3d262b57a56575053e2df67917",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "a0dc80a37eb7e2716c02a94adc8df9baedec192a77bde31669faed228d9ff526",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "bbdd3620a67aedec4b9a68b2c9cc880b6631215e129816aea19902a6f4bc6f41",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-3259",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-20269",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27532",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40711",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1003.006",
+      "name": "DCSync",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 2,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021.001",
+      "name": "Remote Desktop Protocol",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021.006",
+      "name": "Windows Remote Management",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1027.002",
+      "name": "Software Packing",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 5,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 5,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "count": 8,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1098",
+      "name": "Account Manipulation",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 5,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+        "persistence",
+        "initial-access"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1134.001",
+      "name": "Token Impersonation/Theft",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "count": 1,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1136",
+      "name": "Create Account",
+      "tactics": [
+        "persistence"
+      ],
+      "count": 1,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1218",
+      "name": "System Binary Proxy Execution",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1490",
+      "name": "Inhibit System Recovery",
+      "tactics": [
+        "impact"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1548.002",
+      "name": "Bypass User Account Control",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 1,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1559.001",
+      "name": "Component Object Model",
+      "tactics": [
+        "execution"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1560.001",
+      "name": "Archive via Utility",
+      "tactics": [
+        "collection"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1560.002",
+      "name": "Archive via Library",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1569.002",
+      "name": "Service Execution",
+      "tactics": [
+        "execution"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1685",
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": [
+    {
+      "type": "tool",
+      "id": "S0029",
+      "name": "PsExec",
+      "count": 4,
+      "matched_aliases": [
+        "PsExec"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S1040",
+      "name": "Rclone",
+      "count": 4,
+      "matched_aliases": [
+        "Rclone"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S0002",
+      "name": "Mimikatz",
+      "count": 3,
+      "matched_aliases": [
+        "Mimikatz"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S0591",
+      "name": "ConnectWise",
+      "count": 2,
+      "matched_aliases": [
+        "ScreenConnect"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S0359",
+      "name": "Nltest",
+      "count": 1,
+      "matched_aliases": [
+        "Nltest"
+      ]
+    }
+  ]
+}

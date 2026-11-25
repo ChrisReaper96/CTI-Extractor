@@ -1,0 +1,140 @@
+[
+  {
+    "type": "md5",
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 1,
+    "missed": [
+      "7dd26568049fac1b87f676ecfaac9ba0"
+    ],
+    "extra": [],
+    "not_in_text": 1,
+    "precision": null,
+    "recall": 0.0,
+    "text_recall": null
+  },
+  {
+    "type": "sha1",
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 1,
+    "missed": [
+      "bb79502d301ba77745b7dbc5df4269fc7b074cda"
+    ],
+    "extra": [],
+    "not_in_text": 1,
+    "precision": null,
+    "recall": 0.0,
+    "text_recall": null
+  },
+  {
+    "type": "sha256",
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "ipv4",
+    "true_positives": 17,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "domain",
+    "true_positives": 4,
+    "false_positives": 2,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [
+      "gmail.com",
+      "proton.me"
+    ],
+    "not_in_text": 0,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "email",
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "cve",
+    "true_positives": 2,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "technique",
+    "true_positives": 3,
+    "false_positives": 34,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [
+      "T1003",
+      "T1003.003",
+      "T1005",
+      "T1021.001",
+      "T1021.002",
+      "T1040",
+      "T1047",
+      "T1048",
+      "T1049",
+      "T1059.003",
+      "T1070.003",
+      "T1078.001",
+      "T1078.002",
+      "T1083",
+      "T1098",
+      "T1105",
+      "T1106",
+      "T1114",
+      "T1133",
+      "T1190",
+      "T1219.002",
+      "T1486",
+      "T1490",
+      "T1530",
+      "T1539",
+      "T1550.002",
+      "T1550.003",
+      "T1555",
+      "T1556.006",
+      "T1560",
+      "T1567",
+      "T1572",
+      "T1622",
+      "T1657"
+    ],
+    "not_in_text": 0,
+    "precision": 0.08108108108108109,
+    "recall": 1.0,
+    "text_recall": 1.0
+  }
+]

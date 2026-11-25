@@ -1,0 +1,826 @@
+{
+  "type": "bundle",
+  "id": "bundle--6f462096-9268-56ff-93ec-ab1f51280975",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "CTI-Extractor",
+      "identity_class": "system"
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "report",
+      "id": "report--b01c7735-fa4d-5354-8a2e-d9360e6e9f05",
+      "name": "AA26-194A: Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting",
+      "published": "2026-07-13T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--b7a6d140-49a6-5745-92cb-ca69d06b8eb7",
+        "indicator--58cf1094-523b-5abf-9dd5-143a6262068c",
+        "indicator--b0915d6b-5e2d-5416-9c36-6a4ab781f958",
+        "indicator--b0f1b900-d7bc-5e45-b27c-1cbbcda1434e",
+        "indicator--bf929d75-09e4-53bf-8b3a-edf153463bd7",
+        "vulnerability--f8fac014-605a-5fda-b641-034fcd160f81",
+        "vulnerability--f6383fdb-67b7-5ac5-9226-ac101955604a",
+        "vulnerability--1f1ed70d-74d0-5f90-8b9c-8893617ecf08",
+        "attack-pattern--7ede88cb-216d-58e8-acc9-6f229c081e1e",
+        "attack-pattern--df431745-7656-54da-aa11-f104fa74e5b3",
+        "attack-pattern--c80eb724-7627-5a6f-84d0-173b2a49d61b",
+        "attack-pattern--e68aab72-2a63-5ca2-b43d-f8f40e290ec3",
+        "attack-pattern--7c8688c8-7450-5e24-8d87-aae14ba96e04",
+        "attack-pattern--b6871435-a891-52ec-aec4-a39608f814c6",
+        "attack-pattern--0667954b-058b-5135-9826-972670143607",
+        "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+        "attack-pattern--9ad71dfa-1634-5ad5-8100-0b369dda3a91",
+        "attack-pattern--d970b8b8-ffbe-5797-ac49-327d565964b1",
+        "attack-pattern--43654236-2b40-56f6-a2a3-f17d26e22b85",
+        "attack-pattern--9a0434ef-f1de-51de-aa63-8673c44f657d",
+        "attack-pattern--410db8cb-6a7d-5702-b0c7-dd6721e390b0",
+        "attack-pattern--691fa9df-875a-58b5-964b-766e2847f29e",
+        "attack-pattern--8352abe8-a504-54dc-bce7-b655721551d5",
+        "attack-pattern--36079746-bf41-5230-8fe2-bdea3da1fded",
+        "attack-pattern--6471111a-719f-5bf7-af75-3be560d20bab",
+        "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+        "intrusion-set--c43bd0f0-d612-5161-9332-e18ac13706ee",
+        "relationship--0bc68909-a34d-5cde-99c7-66add9730bba",
+        "relationship--7924e7c6-c932-5bcc-9907-d96018c686d6",
+        "relationship--592b0797-4987-5912-a3ea-e85169f4325f",
+        "relationship--3b1f1bb7-0d5a-56fd-8edf-94dd2f5c208f",
+        "relationship--a809a488-aa2e-5fb1-b9cd-da823da327b8",
+        "relationship--3310ebfd-bce5-57b7-b15c-5fa1c35c32cc",
+        "relationship--15f17633-12cf-53b8-9e69-bb69aa19b451",
+        "relationship--2c054ae0-5000-5822-a224-4c931f965164",
+        "relationship--f490d60f-09bc-5490-a20a-db55238bed36",
+        "relationship--39a9159e-9d84-587a-89b6-f96f8d403038",
+        "relationship--3ced7de8-3239-5765-a5e2-3250a4e1cd9a",
+        "relationship--15207300-c711-5cf0-8e71-fc9661db3003",
+        "relationship--f34b0872-277d-55ec-b25c-98c984f0f50e",
+        "relationship--c11d59e2-5c04-5390-9737-0e92414d4eb2",
+        "relationship--1eaa0a99-37f0-5070-9fa9-23626b9d5cfa",
+        "relationship--21a26b55-2454-59c5-8870-6c25273b9a64",
+        "relationship--b9e8cc4c-4d57-5159-b5a8-6fa529846ca5"
+      ],
+      "labels": [
+        "version:1"
+      ],
+      "external_references": [
+        {
+          "source_name": "cisa",
+          "external_id": "AA26-194A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--b7a6d140-49a6-5745-92cb-ca69d06b8eb7",
+      "name": "https://www.sicurezzanazionale.gov.it/",
+      "pattern": "[url:value = 'https://www.sicurezzanazionale.gov.it/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-13T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--58cf1094-523b-5abf-9dd5-143a6262068c",
+      "name": "valisluureamet.ee",
+      "pattern": "[domain-name:value = 'valisluureamet.ee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-13T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--b0915d6b-5e2d-5416-9c36-6a4ab781f958",
+      "name": "supo.fi",
+      "pattern": "[domain-name:value = 'supo.fi']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-13T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--b0f1b900-d7bc-5e45-b27c-1cbbcda1434e",
+      "name": "www.sicurezzanazionale.gov.it",
+      "pattern": "[domain-name:value = 'www.sicurezzanazionale.gov.it']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-13T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--bf929d75-09e4-53bf-8b3a-edf153463bd7",
+      "name": "info@valisluureamet.ee",
+      "pattern": "[email-addr:value = 'info@valisluureamet.ee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-13T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "vulnerability",
+      "id": "vulnerability--f8fac014-605a-5fda-b641-034fcd160f81",
+      "name": "CVE-2018-0171",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2018-0171"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "vulnerability",
+      "id": "vulnerability--f6383fdb-67b7-5ac5-9226-ac101955604a",
+      "name": "CVE-2008-412813",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2008-412813"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "vulnerability",
+      "id": "vulnerability--1f1ed70d-74d0-5f90-8b9c-8893617ecf08",
+      "name": "CVE-2008-4128",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2008-4128"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7ede88cb-216d-58e8-acc9-6f229c081e1e",
+      "name": "OS Credential Dumping",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1003",
+          "url": "https://attack.mitre.org/techniques/T1003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--df431745-7656-54da-aa11-f104fa74e5b3",
+      "name": "Obfuscated Files or Information",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027",
+          "url": "https://attack.mitre.org/techniques/T1027/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c80eb724-7627-5a6f-84d0-173b2a49d61b",
+      "name": "Exfiltration Over Alternative Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exfiltration"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1048",
+          "url": "https://attack.mitre.org/techniques/T1048/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--e68aab72-2a63-5ca2-b43d-f8f40e290ec3",
+      "name": "Exploitation for Privilege Escalation",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1068",
+          "url": "https://attack.mitre.org/techniques/T1068/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7c8688c8-7450-5e24-8d87-aae14ba96e04",
+      "name": "Application Layer Protocol",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1071",
+          "url": "https://attack.mitre.org/techniques/T1071/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--b6871435-a891-52ec-aec4-a39608f814c6",
+      "name": "Proxy",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1090",
+          "url": "https://attack.mitre.org/techniques/T1090/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--0667954b-058b-5135-9826-972670143607",
+      "name": "Exploit Public-Facing Application",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190",
+          "url": "https://attack.mitre.org/techniques/T1190/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+      "name": "Multi-Factor Authentication",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "defense-impairment"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1556.006",
+          "url": "https://attack.mitre.org/techniques/T1556/006/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--9ad71dfa-1634-5ad5-8100-0b369dda3a91",
+      "name": "System Services",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1569",
+          "url": "https://attack.mitre.org/techniques/T1569/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--d970b8b8-ffbe-5797-ac49-327d565964b1",
+      "name": "Acquire Infrastructure",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583",
+          "url": "https://attack.mitre.org/techniques/T1583/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--43654236-2b40-56f6-a2a3-f17d26e22b85",
+      "name": "Virtual Private Server",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003",
+          "url": "https://attack.mitre.org/techniques/T1583/003/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--9a0434ef-f1de-51de-aa63-8673c44f657d",
+      "name": "Network Devices",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1584.008",
+          "url": "https://attack.mitre.org/techniques/T1584/008/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--410db8cb-6a7d-5702-b0c7-dd6721e390b0",
+      "name": "Exploits",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.005",
+          "url": "https://attack.mitre.org/techniques/T1588/005/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--691fa9df-875a-58b5-964b-766e2847f29e",
+      "name": "Scanning IP Blocks",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1595.001",
+          "url": "https://attack.mitre.org/techniques/T1595/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--8352abe8-a504-54dc-bce7-b655721551d5",
+      "name": "Vulnerability Scanning",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1595.002",
+          "url": "https://attack.mitre.org/techniques/T1595/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--36079746-bf41-5230-8fe2-bdea3da1fded",
+      "name": "SNMP (MIB Dump)",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1602.001",
+          "url": "https://attack.mitre.org/techniques/T1602/001/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--6471111a-719f-5bf7-af75-3be560d20bab",
+      "name": "Network Device Configuration Dump",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1602.002",
+          "url": "https://attack.mitre.org/techniques/T1602/002/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "intrusion-set",
+      "id": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "name": "Dragonfly",
+      "aliases": [
+        "Berserk Bear",
+        "Crouching Yeti",
+        "Energetic Bear",
+        "Ghost Blizzard"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0035"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "intrusion-set",
+      "id": "intrusion-set--c43bd0f0-d612-5161-9332-e18ac13706ee",
+      "name": "Salt Typhoon",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1045"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--0bc68909-a34d-5cde-99c7-66add9730bba",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--7ede88cb-216d-58e8-acc9-6f229c081e1e",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--7924e7c6-c932-5bcc-9907-d96018c686d6",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--df431745-7656-54da-aa11-f104fa74e5b3",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--592b0797-4987-5912-a3ea-e85169f4325f",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--c80eb724-7627-5a6f-84d0-173b2a49d61b",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--3b1f1bb7-0d5a-56fd-8edf-94dd2f5c208f",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--e68aab72-2a63-5ca2-b43d-f8f40e290ec3",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--a809a488-aa2e-5fb1-b9cd-da823da327b8",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--7c8688c8-7450-5e24-8d87-aae14ba96e04",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--3310ebfd-bce5-57b7-b15c-5fa1c35c32cc",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--b6871435-a891-52ec-aec4-a39608f814c6",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--15f17633-12cf-53b8-9e69-bb69aa19b451",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--0667954b-058b-5135-9826-972670143607",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--2c054ae0-5000-5822-a224-4c931f965164",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--f490d60f-09bc-5490-a20a-db55238bed36",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--9ad71dfa-1634-5ad5-8100-0b369dda3a91",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--39a9159e-9d84-587a-89b6-f96f8d403038",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--d970b8b8-ffbe-5797-ac49-327d565964b1",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--3ced7de8-3239-5765-a5e2-3250a4e1cd9a",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--43654236-2b40-56f6-a2a3-f17d26e22b85",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--15207300-c711-5cf0-8e71-fc9661db3003",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--9a0434ef-f1de-51de-aa63-8673c44f657d",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--f34b0872-277d-55ec-b25c-98c984f0f50e",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--410db8cb-6a7d-5702-b0c7-dd6721e390b0",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--c11d59e2-5c04-5390-9737-0e92414d4eb2",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--691fa9df-875a-58b5-964b-766e2847f29e",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--1eaa0a99-37f0-5070-9fa9-23626b9d5cfa",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--8352abe8-a504-54dc-bce7-b655721551d5",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--21a26b55-2454-59c5-8870-6c25273b9a64",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--36079746-bf41-5230-8fe2-bdea3da1fded",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-07-13T12:00:00.000Z",
+      "modified": "2026-07-13T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "relationship",
+      "id": "relationship--b9e8cc4c-4d57-5159-b5a8-6fa529846ca5",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--90b78adf-0390-531a-90d5-5bc9c048ccc5",
+      "target_ref": "attack-pattern--6471111a-719f-5bf7-af75-3be560d20bab",
+      "description": "Inferred by CTI-Extractor: co-occurrence in AA26-194A."
+    }
+  ]
+}

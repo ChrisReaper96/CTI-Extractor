@@ -1,0 +1,289 @@
+{
+  "type": "bundle",
+  "id": "bundle--1de09ff3-f493-529a-9aea-a2c064821527",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "CTI-Extractor",
+      "identity_class": "system"
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "report",
+      "id": "report--8bb95d6f-f310-5c27-9d39-90011d4f034a",
+      "name": "AA26-231A: Defending Against an Active Threat to Siemens S7 Series PLCs",
+      "published": "2026-08-19T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--bc424226-f936-5f60-906c-0616d8d600ee",
+        "indicator--3410e2fd-02db-5661-a390-1025417b0843",
+        "indicator--f10516eb-2139-52dc-b1a9-ff04fb2b0be8",
+        "indicator--add3fb21-344c-5dea-8765-55f7e6eb5423",
+        "indicator--94720e18-bb94-51ac-81a9-8aef20ae0f69",
+        "attack-pattern--da9b1bba-a967-5500-969d-d3bef416e5a5",
+        "attack-pattern--b3608020-ad0a-5953-954d-a9d9db81d60f",
+        "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+        "attack-pattern--4c73c50f-2f19-58c9-95db-f69d762acb60",
+        "attack-pattern--c909180e-920d-5797-9de6-47eae17e700b",
+        "attack-pattern--ea42e5c3-bfd6-5533-99a4-fa195a560e8e",
+        "attack-pattern--7f966807-192c-5f2b-aeb9-76b5360faf3f"
+      ],
+      "labels": [
+        "version:1"
+      ],
+      "external_references": [
+        {
+          "source_name": "cisa",
+          "external_id": "AA26-231A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--bc424226-f936-5f60-906c-0616d8d600ee",
+      "name": "https://www.siemens.com/cert",
+      "pattern": "[url:value = 'https://www.siemens.com/cert']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--3410e2fd-02db-5661-a390-1025417b0843",
+      "name": "www.siemens.com",
+      "pattern": "[domain-name:value = 'www.siemens.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--f10516eb-2139-52dc-b1a9-ff04fb2b0be8",
+      "name": "siemens.com",
+      "pattern": "[domain-name:value = 'siemens.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--add3fb21-344c-5dea-8765-55f7e6eb5423",
+      "name": "productcert@siemens.com",
+      "pattern": "[email-addr:value = 'productcert@siemens.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "indicator",
+      "id": "indicator--94720e18-bb94-51ac-81a9-8aef20ae0f69",
+      "name": "services.automation@siemens.com",
+      "pattern": "[email-addr:value = 'services.automation@siemens.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T12:00:00.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--da9b1bba-a967-5500-969d-d3bef416e5a5",
+      "name": "Data from Local System",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1005",
+          "url": "https://attack.mitre.org/techniques/T1005/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--b3608020-ad0a-5953-954d-a9d9db81d60f",
+      "name": "Masquerading",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036",
+          "url": "https://attack.mitre.org/techniques/T1036/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--225ee943-aeab-5608-8a53-36c38fb84439",
+      "name": "Multi-Factor Authentication",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "defense-impairment"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "credential-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1556.006",
+          "url": "https://attack.mitre.org/techniques/T1556/006/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--4c73c50f-2f19-58c9-95db-f69d762acb60",
+      "name": "Develop Capabilities",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1587",
+          "url": "https://attack.mitre.org/techniques/T1587/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--c909180e-920d-5797-9de6-47eae17e700b",
+      "name": "Exploits",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1587.004",
+          "url": "https://attack.mitre.org/techniques/T1587/004/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--ea42e5c3-bfd6-5533-99a4-fa195a560e8e",
+      "name": "Artificial Intelligence",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.007",
+          "url": "https://attack.mitre.org/techniques/T1588/007/"
+        }
+      ]
+    },
+    {
+      "spec_version": "2.1",
+      "created": "2026-08-19T12:00:00.000Z",
+      "modified": "2026-08-19T12:00:00.000Z",
+      "created_by_ref": "identity--4ab37ec7-8796-566f-9931-f6e42731f3be",
+      "type": "attack-pattern",
+      "id": "attack-pattern--7f966807-192c-5f2b-aeb9-76b5360faf3f",
+      "name": "Scan Databases",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1596.005",
+          "url": "https://attack.mitre.org/techniques/T1596/005/"
+        }
+      ]
+    }
+  ]
+}

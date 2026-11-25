@@ -1,0 +1,17 @@
+{
+  "id": "AA26-231A",
+  "title": "Defending Against an Active Threat to Siemens S7 Series PLCs",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a",
+  "published": "2026-08-19T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T01:00:00+00:00",
+      "text_sha256": "1b9b26f76eb6a04e7d53d2c5e298dd542dbb9d03e100b0c976415aadfb6a357e",
+      "results_sha256": "688bf09075c5ad6a3efc931ac60cde10c6aa1ceb9993b4f32029dde35914796d",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": false
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:20+00:00"
+}

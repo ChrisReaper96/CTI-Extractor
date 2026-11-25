@@ -1,0 +1,313 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
+  "indicators": [
+    {
+      "type": "url",
+      "value": "https://www.sicurezzanazionale.gov.it/",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "valisluureamet.ee",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "supo.fi",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "www.sicurezzanazionale.gov.it",
+      "count": 2,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "info@valisluureamet.ee",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2018-0171",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2008-412813",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2008-4128",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1003",
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1068",
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1071",
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1556.006",
+      "name": "Multi-Factor Authentication",
+      "tactics": [
+        "defense-impairment",
+        "persistence",
+        "credential-access"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1569",
+      "name": "System Services",
+      "tactics": [
+        "execution"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583",
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583.003",
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1584.008",
+      "name": "Network Devices",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1588.005",
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1595.001",
+      "name": "Scanning IP Blocks",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1595.002",
+      "name": "Vulnerability Scanning",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1602.001",
+      "name": "SNMP (MIB Dump)",
+      "tactics": [
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1602.002",
+      "name": "Network Device Configuration Dump",
+      "tactics": [
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": [
+    {
+      "type": "actor",
+      "id": "G0035",
+      "name": "Dragonfly",
+      "count": 5,
+      "matched_aliases": [
+        "Berserk Bear",
+        "Crouching Yeti",
+        "Dragonfly",
+        "Energetic Bear",
+        "Ghost Blizzard"
+      ]
+    },
+    {
+      "type": "actor",
+      "id": "G1045",
+      "name": "Salt Typhoon",
+      "count": 1,
+      "matched_aliases": [
+        "Salt Typhoon"
+      ]
+    }
+  ]
+}

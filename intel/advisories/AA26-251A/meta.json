@@ -1,0 +1,17 @@
+{
+  "id": "AA26-251A",
+  "title": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+  "published": "2026-09-08T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T00:59:56+00:00",
+      "text_sha256": "ea7a8cce304a4535f6378093c9be20225d9a7d337251dc468e730a8b1e2ffbeb",
+      "results_sha256": "f83e442f222bcb5b828018d582ad2fe691f74ade9be1c4bf25440a68258c80f8",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": false
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:15+00:00"
+}

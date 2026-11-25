@@ -32,7 +32,62 @@ def _build_parser() -> argparse.ArgumentParser:
     run.add_argument("--obsidian", action="store_true", help="Markdown: link techniques as [[T1234 — Name]]")
 
     sub.add_parser("update-data", help="Re-download MITRE ATT&CK and the IANA TLD list")
+
+    sync = sub.add_parser("sync", help="Fetch CISA advisories into the store, then rebuild the database")
+    sync.add_argument("ids", nargs="*", help="Advisory IDs to fetch (e.g. AA24-109A); default: the RSS feed")
+    sync.add_argument("--store", default="intel", help="Store directory (default: intel)")
+    sync.add_argument("--db", help="SQLite path (default: <store>/cti.db)")
+    sync.add_argument("--limit", type=int, help="Only the first N feed items")
+    sync.add_argument("--delay", type=float, default=1.0, help="Seconds between requests (default: 1)")
+
+    bdb = sub.add_parser("build-db", help="Rebuild the SQLite database from the store")
+    bdb.add_argument("--store", default="intel")
+    bdb.add_argument("--db")
+
+    acc = sub.add_parser("accuracy", help="Precision/recall vs CISA STIX over all stored advisories")
+    acc.add_argument("--store", default="intel")
+    acc.add_argument("--db")
     return parser
+
+
+def _fmt_pct(x) -> str:
+    return "  -  " if x is None else f"{x:5.1%}"
+
+
+def _print_accuracy(db_path) -> None:
+    from cti_extractor.db import accuracy
+
+    rows = accuracy(db_path)
+    if not rows:
+        print("No advisories with a CISA STIX bundle yet.")
+        return
+    print(f"{'type':<10} {'advs':>4} {'TP':>5} {'FP':>5} {'FN':>5}  precision  recall  in-text recall")
+    for kind, r in rows.items():
+        print(f"{kind:<10} {r['advisories']:>4} {r['tp']:>5} {r['fp']:>5} {r['fn']:>5}    "
+              f"{_fmt_pct(r['precision'])}    {_fmt_pct(r['recall'])}      {_fmt_pct(r['text_recall'])}")
+    print("(precision is a lower bound: CISA bundles omit some real IOCs)")
+
+
+def _run_store_command(args: argparse.Namespace) -> int:
+    from cti_extractor.db import build_db
+    from cti_extractor.feed import items_for_ids, sync_feed, sync_items
+    from cti_extractor.store import Store
+
+    store = Store(args.store)
+    db_path = args.db or Path(args.store) / "cti.db"
+    status = 0
+    if args.command == "sync":
+        log = lambda line: print(line, file=sys.stderr)  # noqa: E731
+        if args.ids:
+            results = sync_items(store, items_for_ids(args.ids), delay=args.delay, log=log)
+        else:
+            results = sync_feed(store, limit=args.limit, delay=args.delay, log=log)
+        status = 1 if any(s.startswith("error") for s in results.values()) else 0
+    if args.command in ("sync", "build-db"):
+        print(f"database: {build_db(store, db_path)}", file=sys.stderr)
+    if args.command in ("sync", "accuracy"):
+        _print_accuracy(db_path)
+    return status
 
 
 def _render(report, fmt: str, obsidian: bool) -> str:
@@ -88,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "update-data":
         print(update_data())
         return 0
+    if args.command in ("sync", "build-db", "accuracy"):
+        return _run_store_command(args)
     parser.print_help()
     return 0
 

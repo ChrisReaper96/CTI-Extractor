@@ -1,6 +1,6 @@
 {
   "label": "heldout-after",
-  "seconds": 8.993266399978893,
+  "seconds": 10.848788000002969,
   "summary": {
     "md5": {
       "tp": 36,
@@ -39,22 +39,22 @@
       "text_recall": 1.0
     },
     "domain": {
-      "tp": 35,
-      "fp": 62,
-      "fn": 1,
-      "fn_not_in_text": 0,
-      "precision": 0.36082474226804123,
-      "recall": 0.9722222222222222,
-      "text_recall": 0.9722222222222222
+      "tp": 36,
+      "fp": 61,
+      "fn": 5,
+      "fn_not_in_text": 2,
+      "precision": 0.3711340206185567,
+      "recall": 0.8780487804878049,
+      "text_recall": 0.9230769230769231
     },
     "url": {
       "tp": 133,
       "fp": 7,
-      "fn": 5,
-      "fn_not_in_text": 2,
+      "fn": 0,
+      "fn_not_in_text": 0,
       "precision": 0.95,
-      "recall": 0.9637681159420289,
-      "text_recall": 0.9779411764705882
+      "recall": 1.0,
+      "text_recall": 1.0
     },
     "email": {
       "tp": 0,
@@ -84,13 +84,13 @@
       "text_recall": 1.0
     },
     "all_iocs": {
-      "tp": 497,
-      "fp": 289,
-      "fn": 130,
+      "tp": 498,
+      "fp": 288,
+      "fn": 129,
       "fn_not_in_text": 126,
-      "precision": 0.6323155216284987,
-      "recall": 0.7926634768740032,
-      "text_recall": 0.9920159680638723
+      "precision": 0.6335877862595419,
+      "recall": 0.7942583732057417,
+      "text_recall": 0.9940119760479041
     }
   },
   "advisories": {
@@ -245,10 +245,12 @@
         },
         {
           "type": "domain",
-          "true_positives": 18,
-          "false_positives": 14,
-          "false_negatives": 1,
+          "true_positives": 19,
+          "false_positives": 13,
+          "false_negatives": 3,
           "missed": [
+            "myappearinc.com/acquire/draft/c7lh0s5jv",
+            "pastebin.mozilla.org/z54vudf9/raw",
             "recruitment-interview.org"
           ],
           "extra": [
@@ -263,30 +265,25 @@
             "pastebin.mozilla.org",
             "pikaluna.com",
             "protect-us.mimecast.com",
-            "provincial-gaiters-gw.aws-use1.cloud-ara.tyk.io",
             "stroeck.at",
             "www.recruitment-interview.org"
           ],
           "not_in_text": 0,
-          "precision": 0.5625,
-          "recall": 0.9473684210526315,
-          "text_recall": 0.9473684210526315
+          "precision": 0.59375,
+          "recall": 0.8636363636363636,
+          "text_recall": 0.8636363636363636
         },
         {
           "type": "url",
           "true_positives": 15,
           "false_positives": 0,
-          "false_negatives": 3,
-          "missed": [
-            "myappearinc.com/acquire/draft/c7lh0s5jv",
-            "pastebin.mozilla.org/Z54Vudf9/raw",
-            "provincial-gaiters-gw.aws-use1.cloud-ara.tyk.io"
-          ],
+          "false_negatives": 0,
+          "missed": [],
           "extra": [],
           "not_in_text": 0,
           "precision": 1.0,
-          "recall": 0.8333333333333334,
-          "text_recall": 0.8333333333333334
+          "recall": 1.0,
+          "text_recall": 1.0
         },
         {
           "type": "technique",
@@ -520,31 +517,31 @@
           "type": "domain",
           "true_positives": 6,
           "false_positives": 3,
-          "false_negatives": 0,
-          "missed": [],
+          "false_negatives": 2,
+          "missed": [
+            "198.199.74.207:1234/update.jsp",
+            "5.188.206.76:8000/se1.dll"
+          ],
           "extra": [
             "gmail.com",
             "rsv-box.com",
             "support-mult.com"
           ],
-          "not_in_text": 0,
+          "not_in_text": 2,
           "precision": 0.6666666666666666,
-          "recall": 1.0,
+          "recall": 0.75,
           "text_recall": 1.0
         },
         {
           "type": "url",
           "true_positives": 8,
           "false_positives": 0,
-          "false_negatives": 2,
-          "missed": [
-            "198.199.74.207:1234/update.jsp",
-            "5.188.206.76:8000/se1.dll"
-          ],
+          "false_negatives": 0,
+          "missed": [],
           "extra": [],
-          "not_in_text": 2,
+          "not_in_text": 0,
           "precision": 1.0,
-          "recall": 0.8,
+          "recall": 1.0,
           "text_recall": 1.0
         },
         {

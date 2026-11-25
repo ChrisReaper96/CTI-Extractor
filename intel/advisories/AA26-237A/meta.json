@@ -1,0 +1,17 @@
+{
+  "id": "AA26-237A",
+  "title": "A Tale of Two SOCs: Insights From Two Red Team Assessments",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a",
+  "published": "2026-08-25T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T00:59:58+00:00",
+      "text_sha256": "f0dfcafb2e78a92391e6346f2fbbbf2ef9fccb0443f49dd662144b8454d015bc",
+      "results_sha256": "050896fa68ac65aa42019b434cf49737c6ce1bdb89853cda9e5d7f5754214400",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": false
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:17+00:00"
+}

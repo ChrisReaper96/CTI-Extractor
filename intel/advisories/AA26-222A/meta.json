@@ -1,0 +1,23 @@
+{
+  "id": "AA26-222A",
+  "title": "#StopRansomware: Gunra Ransomware",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a",
+  "published": "2026-08-10T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T01:00:04+00:00",
+      "text_sha256": "64a3662258631e3bc0b72b59dd4ac0c5a88ae467e62d41bed69f0c31dcfd323a",
+      "results_sha256": "e143dcd26583658574f6ce50066496d2264707a40ef5d4f7aeb3be4e0c72eef9",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": true,
+      "reprocessed": [
+        {
+          "at": "2026-11-25T01:02:23+00:00",
+          "extractor": "0.2.0+attack-2026-11-25"
+        }
+      ]
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:23+00:00"
+}

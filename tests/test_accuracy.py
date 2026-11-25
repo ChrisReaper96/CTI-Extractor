@@ -54,6 +54,23 @@ def test_half_defanged_url_does_not_crash():
     assert ("url", "http://1.2.3.4/a.bin") in found
 
 
+def test_onion_addresses_are_domains():
+    onion = "gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad.onion"
+    assert ("domain", onion) in iocs(f"Leak site: {onion}")
+
+
+def test_service_labels_with_underscore():
+    assert ("domain", "_msdcs.cktime.ooguy.com") in iocs("C2 _msdcs.cktime.ooguy.com seen")
+
+
+def test_evaluator_treats_schemeless_url_as_domain(tmp_path):
+    bundle = tmp_path / "b.json"
+    bundle.write_text('{"objects": [{"type": "indicator", "pattern": "[url:value = \'s3crts.softether.net\']"}]}',
+                      encoding="utf-8")
+    truth = load_ground_truth(bundle)
+    assert truth["domain"] == {"s3crts.softether.net"} and truth["url"] == set()
+
+
 # --- Techniques ---------------------------------------------------------------
 
 def test_revoked_technique_id_maps_to_current():

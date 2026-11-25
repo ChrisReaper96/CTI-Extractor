@@ -1,0 +1,17 @@
+{
+  "id": "AA26-194A",
+  "title": "Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
+  "published": "2026-07-13T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T01:00:11+00:00",
+      "text_sha256": "c07d337ec1d3e6bee3f00aef47b48b7326b241a164ad5afb5359ddee53fe3c69",
+      "results_sha256": "1077a529be6c611f846cfeb267bfe9ebb315caad4426368b186e02ea6d3eed56",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": false
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:28+00:00"
+}

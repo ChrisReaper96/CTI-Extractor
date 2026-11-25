@@ -1,0 +1,416 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a",
+  "indicators": [
+    {
+      "type": "url",
+      "value": "https://portal.azure.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "portal.azure.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1003",
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1003.006",
+      "name": "DCSync",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 8,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1018",
+      "name": "Remote System Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021.001",
+      "name": "Remote Desktop Protocol",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1021.004",
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1056.001",
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "count": 3,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1069.002",
+      "name": "Domain Groups",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1087.002",
+      "name": "Domain Account",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1090.001",
+      "name": "Internal Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1114",
+      "name": "Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1136.002",
+      "name": "Domain Account",
+      "tactics": [
+        "persistence"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1204",
+      "name": "User Execution",
+      "tactics": [
+        "execution"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1213.005",
+      "name": "Messaging Applications",
+      "tactics": [
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1526",
+      "name": "Cloud Service Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1550.001",
+      "name": "Application Access Token",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1552",
+      "name": "Unsecured Credentials",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1556.009",
+      "name": "Conditional Access Policies",
+      "tactics": [
+        "defense-impairment",
+        "persistence",
+        "credential-access"
+      ],
+      "count": 2,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 6,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1588.002",
+      "name": "Tool",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1589.001",
+      "name": "Credentials",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1589.002",
+      "name": "Email Addresses",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1615",
+      "name": "Group Policy Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1649",
+      "name": "Steal or Forge Authentication Certificates",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": [
+    {
+      "type": "tool",
+      "id": "S0521",
+      "name": "BloodHound",
+      "count": 7,
+      "matched_aliases": [
+        "BloodHound"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S1071",
+      "name": "Rubeus",
+      "count": 2,
+      "matched_aliases": [
+        "Rubeus"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "S0684",
+      "name": "ROADTools",
+      "count": 1,
+      "matched_aliases": [
+        "ROADTools"
+      ]
+    }
+  ]
+}

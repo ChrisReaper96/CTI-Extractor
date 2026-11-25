@@ -1,0 +1,17 @@
+{
+  "id": "AA26-113A",
+  "title": "Defending Against China-Nexus Covert Networks of Compromised Devices",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a",
+  "published": "2026-04-23T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T01:00:13+00:00",
+      "text_sha256": "c81543f7d2153ec6a44eb8b5562c287af81d306e753b14b949a7ddff6506ac28",
+      "results_sha256": "c9533ceabc2999c8a0fc2dba21ad7f45f9be1b94f1f6241abaeea111a0055fff",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": false
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:30+00:00"
+}

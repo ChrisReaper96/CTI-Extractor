@@ -1,0 +1,18 @@
+{
+  "id": "AA26-097A",
+  "title": "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+  "published": "2026-04-07T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T01:00:16+00:00",
+      "text_sha256": "a5f175565bed1a12582e36131107b780e856b11b253bfb9f9091cf843cd53bc1",
+      "results_sha256": "49dbe9f15a1bdfbfcdedaa7c1415b2c425190c04b9754d16ee6668a5a1404990",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": true
+    }
+  ],
+  "last_revised": "2026-07-22T12:00:00Z",
+  "last_checked": "2026-11-25T01:02:33+00:00"
+}

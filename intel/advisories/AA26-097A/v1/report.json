@@ -1,0 +1,215 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+  "indicators": [
+    {
+      "type": "ipv4",
+      "value": "185.82.73.175",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "141.11.164.153",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "175.110.121.42",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "175.110.121.39",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "175.110.121.41",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "175.110.121.107",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "192.142.54.79",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "84.200.205.165",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.225.17.225",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "79.133.46.209",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "88.80.150.199",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "88.80.150.200",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "88.80.150.202",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.162",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.164",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.165",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.167",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.168",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.170",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.82.73.171",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "135.136.1.133",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1219",
+      "name": "Remote Access Tools",
+      "tactics": [
+        "command-and-control"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1565",
+      "name": "Data Manipulation",
+      "tactics": [
+        "impact"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": []
+}

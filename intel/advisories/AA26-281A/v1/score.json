@@ -1,0 +1,120 @@
+[
+  {
+    "type": "md5",
+    "true_positives": 32,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "sha1",
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 6,
+    "missed": [
+      "43ff00f0c162f7051d43c6e4cb7c0ad6be04086c",
+      "45cbac212b02d4f5561c4b2ca755a5d4b6aad8d0",
+      "90da10004c8f6fafdaa2cf18922670a745564f45",
+      "b0db2ab67be5853096046606ef7d396a514da8e7",
+      "f5b29301b8086494c029d76f8eed3d4240150477",
+      "fb940486460bfee7c971590778dc639a02d37d7f"
+    ],
+    "extra": [],
+    "not_in_text": 6,
+    "precision": null,
+    "recall": 0.0,
+    "text_recall": null
+  },
+  {
+    "type": "sha256",
+    "true_positives": 32,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "ipv4",
+    "true_positives": 514,
+    "false_positives": 3,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [
+      "191.232.188.144",
+      "2.3.20.2",
+      "2.3.24.1"
+    ],
+    "not_in_text": 0,
+    "precision": 0.9941972920696325,
+    "recall": 1.0,
+    "text_recall": 1.0
+  },
+  {
+    "type": "domain",
+    "true_positives": 216,
+    "false_positives": 6,
+    "false_negatives": 11,
+    "missed": [
+      "back.pl",
+      "bbscan.py",
+      "dirmap.py",
+      "dirsearch.py",
+      "oneforall.py",
+      "packerfuzzer.py",
+      "shuize.py",
+      "sqlmap.py",
+      "subdomainsbrute.py",
+      "trust.feeee",
+      "upl.natcloudservice.com/ews"
+    ],
+    "extra": [
+      "hmbcloud.com",
+      "hmbcloud.net",
+      "hmbiplc-01.com",
+      "iepl.node.cm",
+      "www.www.smtp.sunmoon.website",
+      "www.www.sunmoon.website"
+    ],
+    "not_in_text": 0,
+    "precision": 0.972972972972973,
+    "recall": 0.9515418502202643,
+    "text_recall": 0.9515418502202643
+  },
+  {
+    "type": "url",
+    "true_positives": 0,
+    "false_positives": 3,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [
+      "https://natcloudservice.com/ews",
+      "https://upl.natcloudservice.com",
+      "https://upl.natcloudservice.com.ews"
+    ],
+    "not_in_text": 0,
+    "precision": 0.0,
+    "recall": null,
+    "text_recall": null
+  },
+  {
+    "type": "cve",
+    "true_positives": 8,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "missed": [],
+    "extra": [],
+    "not_in_text": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "text_recall": 1.0
+  }
+]

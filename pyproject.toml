@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cti-extractor"
-version = "0.1.0"
+version = "0.2.0"
 description = "Offline, rule-based extraction of IOCs, MITRE ATT&CK TTPs, threat actors and malware from threat intelligence reports."
 requires-python = ">=3.10"
 dependencies = []

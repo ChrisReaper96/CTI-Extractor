@@ -72,7 +72,8 @@ def _kind_from_name(name: str) -> str:
     return "text"
 
 
-def load_url(url: str) -> str:
+def fetch(url: str) -> tuple[bytes, str]:
+    """Download `url` and return (body, content type)."""
     if not url.lower().startswith(("http://", "https://")):
         raise ValueError(f"Only http(s) URLs are supported: {url}")
     req = urllib.request.Request(url, headers={"User-Agent": _USER_AGENT})
@@ -81,14 +82,23 @@ def load_url(url: str) -> str:
         ctype = resp.headers.get_content_type()
     if len(data) > MAX_DOWNLOAD_BYTES:
         raise ValueError(f"Download exceeds {MAX_DOWNLOAD_BYTES // (1024 * 1024)} MB limit: {url}")
+    return data, ctype
 
+
+def bytes_to_text(data: bytes, name: str = "", ctype: str = "") -> str:
+    """Plain text from downloaded or stored bytes (PDF, HTML or text)."""
     if ctype == "application/pdf" or data[:5] == b"%PDF-":
         kind = "pdf"
     elif "html" in ctype:
         kind = "html"
     else:
-        kind = _kind_from_name(url.split("?", 1)[0])
+        kind = _kind_from_name(name.split("?", 1)[0])
     return _decode(data, kind)
+
+
+def load_url(url: str) -> str:
+    data, ctype = fetch(url)
+    return bytes_to_text(data, url, ctype)
 
 
 def load_file(path: str | Path) -> str:

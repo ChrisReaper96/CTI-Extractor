@@ -40,7 +40,8 @@ _IPV4 = re.compile(
 )
 _IPV6 = re.compile(r"(?<![\w:])(?:[0-9A-Fa-f]{0,4}:){2,7}[0-9A-Fa-f]{0,4}(?![\w:])")
 _EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,63}\b")
-_DOMAIN = re.compile(r"\b(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}\b")
+# A label may start with "_" (DNS service labels such as _msdcs, _ldap._tcp).
+_DOMAIN = re.compile(r"\b(?:_?[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}\b")
 _CVE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
 _HASHES = {
     "sha512": re.compile(r"(?<![0-9A-Fa-f])[0-9A-Fa-f]{128}(?![0-9A-Fa-f])"),
@@ -66,8 +67,14 @@ def _tlds() -> frozenset[str]:
     )
 
 
+# Special-use names (RFC 6761/7686) that IANA's root-zone list leaves out.
+# .onion is how ransomware leak sites and Tor C2 are written.
+_SPECIAL_USE_TLDS = frozenset({"onion"})
+
+
 def _valid_tld(domain: str) -> bool:
-    return domain.rsplit(".", 1)[-1].lower() in _tlds()
+    tld = domain.rsplit(".", 1)[-1].lower()
+    return tld in _tlds() or tld in _SPECIAL_USE_TLDS
 
 
 def _is_private(ip: str) -> bool:

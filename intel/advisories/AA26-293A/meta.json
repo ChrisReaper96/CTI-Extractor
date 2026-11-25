@@ -1,0 +1,17 @@
+{
+  "id": "AA26-293A",
+  "title": "#StopRansomware: SafePay Ransomware",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+  "published": "2026-10-20T12:00:00+00:00",
+  "versions": [
+    {
+      "version": 1,
+      "fetched": "2026-11-25T00:59:48+00:00",
+      "text_sha256": "a731cad81c7cad2b1712f7430cfe07601bc0eb811a48a6b5844cc76ec04c7409",
+      "results_sha256": "3f00a9049f562306252ea82b78bd9f2fe55cd663e95d47638f59e97a569f00ff",
+      "extractor": "0.2.0+attack-2026-11-25",
+      "has_cisa_stix": true
+    }
+  ],
+  "last_checked": "2026-11-25T01:02:08+00:00"
+}

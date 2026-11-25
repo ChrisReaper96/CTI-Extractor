@@ -1,0 +1,91 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a",
+  "indicators": [],
+  "techniques": [
+    {
+      "id": "T1090.003",
+      "name": "Multi-hop Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583",
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583.003",
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1584",
+      "name": "Compromise Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1584.005",
+      "name": "Botnet",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1584.008",
+      "name": "Network Devices",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 1,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": [
+    {
+      "type": "actor",
+      "id": "G1017",
+      "name": "Volt Typhoon",
+      "count": 2,
+      "matched_aliases": [
+        "Volt Typhoon"
+      ]
+    }
+  ]
+}

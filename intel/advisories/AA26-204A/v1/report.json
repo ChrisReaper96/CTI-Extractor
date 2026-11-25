@@ -1,0 +1,948 @@
+{
+  "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a",
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "zmailanalytics.com",
+      "count": 2,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "zimbra-metadata.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "analyticemailmeter.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "emailanalytics.com.ua",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "mailnalysis.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "zimbrastat.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "zimbrasoft.com.ua",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "synacorzimbra.nl",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "istc-cloud.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.zmailanalytics.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.zimbra-metadata.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.analyticemailmeter.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.emailanalytics.com.ua",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.mailnalysis.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.zimbrastat.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.zimbrasoft.com.ua",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.synacorzimbra.nl",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "i.istc-cloud.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "proton.me",
+      "count": 4,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "buildandconsulting.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "pinmx.net",
+      "count": 2,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "isofts.kiev.ua",
+      "count": 2,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "domain",
+      "value": "navs.edu.ua",
+      "count": 2,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "216.252.238.104",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "216.252.238.18",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "37.120.247.228",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "185.86.79.95",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "104.248.134.194",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "64.226.124.190",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "193.238.152.66",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "216.252.238.64",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "ipv4",
+      "value": "194.156.103.193",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "ivanka.zurabishvili@proton.me",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "zmul1@buildandconsulting.com",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "garrysmithme@pinmx.net",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "hostingclient@pinmx.net",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "c.laurent.ejfa@proton.me",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "j.moreau.epsc@proton.me",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "email",
+      "value": "liberty.insights@proton.me",
+      "count": 1,
+      "private": false,
+      "defanged": true,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "2e4f314bc9943cab5005d6fde0b271c74d47bc9d",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "50a87d926621dd06389ba50d86e0ff574ed713a8",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "c5a72420e7bb308d078e62128430897f82194c95",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "8959c4d29e29f02ea94ea8bb21c8df2594c5549d",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "62eb76432597694edb01c1fe57aab0cfe03a7178",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "cddf5c3be1e07f28140aed165b929bf2d614922a",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "18b3ad442ce73cc8656d51d75bbd7c855f2cb7e8",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "1b25041ececf2457eef0270fc1d785cec8ec9ded",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "e4fe6466a4f9a4249fe330651e914e45bbdca44a",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha1",
+      "value": "b6b77c9a455225d525834a403ca9ef5481ed0447",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "98df604ecc57f884a2e6ce3266a0013ad64455cac48442c2312cfa4765007aaf",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "60db9abae75cd8ccc49dd7ea5feb41677566dcd442f12ebc5745ffd2810fb874",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "b1f5beb1175fc5c7d1806a2f0d900eb124c54f0286c5c52b66eea7a6633adb1d",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "sha256",
+      "value": "1517b3caa495f6c4e832df9c75fc94667e3c233773f7fa4e056d5e30e5ead760",
+      "count": 1,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-66376",
+      "count": 10,
+      "private": false,
+      "defanged": false,
+      "reference": false
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1027.010",
+      "name": "Command Obfuscation",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1027.017",
+      "name": "SVG Smuggling",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1048.002",
+      "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1048.003",
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1074.002",
+      "name": "Remote Data Staging",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1087",
+      "name": "Account Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1098",
+      "name": "Account Manipulation",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1110.003",
+      "name": "Password Spraying",
+      "tactics": [
+        "credential-access"
+      ],
+      "count": 1,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1114",
+      "name": "Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1119",
+      "name": "Automated Collection",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1185",
+      "name": "Browser Session Hijacking",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1199",
+      "name": "Trusted Relationship",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1203",
+      "name": "Exploitation for Client Execution",
+      "tactics": [
+        "execution"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1550.004",
+      "name": "Web Session Cookie",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1556.006",
+      "name": "Multi-Factor Authentication",
+      "tactics": [
+        "defense-impairment",
+        "persistence",
+        "credential-access"
+      ],
+      "count": 4,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1557",
+      "name": "Adversary-in-the-Middle",
+      "tactics": [
+        "credential-access",
+        "collection"
+      ],
+      "count": 3,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactics": [
+        "initial-access"
+      ],
+      "count": 8,
+      "matched_by": [
+        "id",
+        "name"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583",
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1583.003",
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1587",
+      "name": "Develop Capabilities",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1587.001",
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1587.004",
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1588.002",
+      "name": "Tool",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1589.001",
+      "name": "Credentials",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1589.002",
+      "name": "Email Addresses",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1593",
+      "name": "Search Open Websites/Domains",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1595",
+      "name": "Active Scanning",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1596.005",
+      "name": "Scan Databases",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1597",
+      "name": "Search Closed Sources",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1597.002",
+      "name": "Purchase Technical Data",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1608",
+      "name": "Stage Capabilities",
+      "tactics": [
+        "resource-development"
+      ],
+      "count": 2,
+      "matched_by": [
+        "id"
+      ],
+      "legacy_ids": []
+    },
+    {
+      "id": "T1684",
+      "name": "Social Engineering",
+      "tactics": [
+        "stealth"
+      ],
+      "count": 2,
+      "matched_by": [
+        "name"
+      ],
+      "legacy_ids": []
+    }
+  ],
+  "entities": [
+    {
+      "type": "tool",
+      "id": "S9003",
+      "name": "evilginx2",
+      "count": 3,
+      "matched_aliases": [
+        "evilginx2"
+      ]
+    }
+  ]
+}
