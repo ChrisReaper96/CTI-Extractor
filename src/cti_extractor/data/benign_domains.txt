@@ -1,0 +1,83 @@
+# Domains that appear in threat reports as citations, contacts or vendors, not as IOCs.
+# A domain matches an entry if it equals it or is a subdomain of it.
+# Entries starting with "." are public suffixes (government / military).
+# Keep this list GENERAL: do not add domains just because one benchmark report cites them.
+
+# Government and military suffixes
+.gov
+.mil
+.gov.au
+.govt.nz
+.gov.uk
+.gc.ca
+.gouv.fr
+.gov.ie
+.gov.sg
+.go.jp
+.bund.de
+.admin.ch
+.europa.eu
+
+# National CERTs / standards bodies without a government suffix
+cisecurity.org
+msisac.org
+first.org
+mitre.org
+cve.org
+ncsc.nl
+cert.org
+enisa.europa.eu
+
+# Security vendors and research blogs
+crowdstrike.com
+mandiant.com
+microsoft.com
+google.com
+paloaltonetworks.com
+sophos.com
+trendmicro.com
+sentinelone.com
+kaspersky.com
+eset.com
+welivesecurity.com
+checkpoint.com
+fortinet.com
+fortiguard.com
+cisco.com
+talosintelligence.com
+proofpoint.com
+recordedfuture.com
+trellix.com
+mcafee.com
+broadcom.com
+security.com
+symantec.com
+malwarebytes.com
+bitdefender.com
+secureworks.com
+rapid7.com
+tenable.com
+qualys.com
+huntress.com
+redcanary.com
+arcticwolf.com
+blackberry.com
+cybereason.com
+deepinstinct.com
+zscaler.com
+cloudflare.com
+akamai.com
+ibm.com
+attackiq.com
+thedfirreport.com
+virustotal.com
+
+# Security news
+bleepingcomputer.com
+securityaffairs.com
+therecord.media
+darkreading.com
+securityweek.com
+thehackernews.com
+krebsonsecurity.com
+techtarget.com

@@ -26,6 +26,8 @@ def _build_parser() -> argparse.ArgumentParser:
     run.add_argument("-f", "--format", choices=sorted(FORMATS), default="json")
     run.add_argument("-o", "--output", help="Write to this file (or directory, for multiple sources)")
     run.add_argument("--no-private", action="store_true", help="Drop private/reserved IP addresses")
+    run.add_argument("--keep-references", action="store_true",
+                     help="Keep domains/URLs/emails that look like citations or contacts (marked 'reference')")
     run.add_argument("--ids-only", action="store_true", help="Only detect explicit technique IDs (T1234), not names")
     run.add_argument("--obsidian", action="store_true", help="Markdown: link techniques as [[T1234 — Name]]")
 
@@ -59,6 +61,7 @@ def _run_extract(args: argparse.Namespace) -> int:
             source="<stdin>" if source == "-" else source,
             include_private=not args.no_private,
             match_technique_names=not args.ids_only,
+            include_references=args.keep_references,
         )
         rendered = _render(report, args.format, args.obsidian)
 

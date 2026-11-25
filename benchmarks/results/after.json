@@ -1,0 +1,508 @@
+{
+  "label": "after",
+  "seconds": 4.8903512000106275,
+  "summary": {
+    "md5": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 38,
+      "fn_not_in_text": 38,
+      "precision": 1.0,
+      "recall": 0.13636363636363635,
+      "text_recall": 1.0
+    },
+    "sha1": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 37,
+      "fn_not_in_text": 37,
+      "precision": 1.0,
+      "recall": 0.11904761904761904,
+      "text_recall": 1.0
+    },
+    "sha256": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 1,
+      "fn_not_in_text": 1,
+      "precision": 1.0,
+      "recall": 0.9824561403508771,
+      "text_recall": 1.0
+    },
+    "ipv4": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "text_recall": 1.0
+    },
+    "domain": {
+      "tp": 2,
+      "fp": 8,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 0.2,
+      "recall": 1.0,
+      "text_recall": 1.0
+    },
+    "url": {
+      "tp": 0,
+      "fp": 4,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 0.0,
+      "recall": null,
+      "text_recall": null
+    },
+    "email": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 0.0,
+      "recall": null,
+      "text_recall": null
+    },
+    "cve": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "text_recall": 1.0
+    },
+    "technique": {
+      "tp": 9,
+      "fp": 8,
+      "fn": 0,
+      "fn_not_in_text": 0,
+      "precision": 0.5294117647058824,
+      "recall": 1.0,
+      "text_recall": 1.0
+    },
+    "all_iocs": {
+      "tp": 73,
+      "fp": 13,
+      "fn": 76,
+      "fn_not_in_text": 76,
+      "precision": 0.8488372093023255,
+      "recall": 0.4899328859060403,
+      "text_recall": 1.0
+    }
+  },
+  "advisories": {
+    "aa23-165a": {
+      "indicators": 8,
+      "techniques": 42,
+      "entities": [
+        "malware:LockBit 3.0",
+        "malware:LockBit 2.0",
+        "malware:BlackCat",
+        "malware:Cobalt Strike",
+        "malware:StealBit",
+        "malware:Avaddon",
+        "malware:Conti",
+        "malware:Royal",
+        "tool:PsExec",
+        "tool:AdFind",
+        "tool:ConnectWise",
+        "tool:Mimikatz",
+        "tool:Rclone",
+        "tool:Impacket",
+        "tool:LaZagne",
+        "tool:BloodHound",
+        "tool:UACMe",
+        "tool:cmd"
+      ],
+      "domains": []
+    },
+    "aa23-320a": {
+      "indicators": 7,
+      "techniques": 42,
+      "entities": [
+        "actor:Scattered Spider",
+        "malware:Raccoon Stealer",
+        "malware:WarzoneRAT",
+        "tool:ConnectWise",
+        "tool:Mimikatz"
+      ],
+      "domains": [
+        "mega.nz",
+        "targetsname-sso.com",
+        "targetsname-servicedesk.com",
+        "targetsname-okta.com",
+        "targetsname-cms.com",
+        "targetsname-helpdesk.com",
+        "oktalogin-targetcompany.com"
+      ]
+    },
+    "aa23-352a": {
+      "indicators": 23,
+      "techniques": 20,
+      "entities": [
+        "actor:Play",
+        "malware:Playcrypt",
+        "malware:SystemBC",
+        "malware:Cobalt Strike",
+        "tool:Mimikatz",
+        "tool:AdFind",
+        "tool:PsExec",
+        "tool:BloodHound",
+        "tool:Nltest",
+        "tool:Tor"
+      ],
+      "domains": [
+        "gmx.de",
+        "web.de"
+      ],
+      "scores": [
+        {
+          "type": "md5",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 10,
+          "missed": [
+            "033c9f28acadaaa32d947a4026020bea",
+            "046d8658c6ca9df9f9a8143aeb85a559",
+            "09f341874f72a5cfcedbca707bfd1b3b",
+            "1dfac999ed2123e31e85674196ae9513",
+            "30040c652389249374528ea6887ce012",
+            "4412f230da1a3954d5065395b512ff49",
+            "513c17ab6d8ec79ea6c5e196da67722c",
+            "78e4bf5353107ea0c2779333300d1ed0",
+            "7ae9b68a55059d38e170e698cda22cee",
+            "8fcb6fb21b4326466378991e42ce9865"
+          ],
+          "extra": [],
+          "not_in_text": 10,
+          "precision": null,
+          "recall": 0.0,
+          "text_recall": null
+        },
+        {
+          "type": "sha1",
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 10,
+          "missed": [
+            "3878917397c055dcd0999ac681c9c7a83cba0f78",
+            "3890272563cd044761a9a5c0ab049a2117b38884",
+            "3a831bc0c30c6c330070d3065c4c7b39305a9822",
+            "48c62ced29bfbdf25b60c692c9b2b9396c895ee3",
+            "51d3d661774cc50bb22e62beafc4bc6029df2392",
+            "6e8582faeaf34f63fbe0083a811bcce1aa6c31de",
+            "8765cc8cba689398cf6487101ecfcd901f153378",
+            "b86f648484364d6dbd0f42b526d4f25814ff00e7",
+            "dd27145d9e4ec4a921b664183a9cbebee568c234",
+            "f0c3f1fd5fc95611f755b161b67d2057d73f0fb8"
+          ],
+          "extra": [],
+          "not_in_text": 10,
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "text_recall": 1.0
+        },
+        {
+          "type": "sha256",
+          "true_positives": 15,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [],
+          "not_in_text": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "text_recall": 1.0
+        },
+        {
+          "type": "domain",
+          "true_positives": 0,
+          "false_positives": 2,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [
+            "gmx.de",
+            "web.de"
+          ],
+          "not_in_text": 0,
+          "precision": 0.0,
+          "recall": null,
+          "text_recall": null
+        },
+        {
+          "type": "cve",
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [],
+          "not_in_text": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "text_recall": 1.0
+        }
+      ]
+    },
+    "aa24-109a": {
+      "indicators": 70,
+      "techniques": 60,
+      "entities": [
+        "actor:Akira",
+        "malware:Akira",
+        "malware:Megazord",
+        "malware:Cobalt Strike",
+        "malware:SystemBC",
+        "malware:Conti",
+        "malware:HeartCrypt",
+        "tool:Nltest",
+        "tool:Mimikatz",
+        "tool:LaZagne",
+        "tool:Rclone",
+        "tool:Tor",
+        "tool:cmd",
+        "tool:AdFind",
+        "tool:Impacket",
+        "tool:Tasklist",
+        "tool:esentutl"
+      ],
+      "domains": [
+        "level.io",
+        "polizei.bwl.de",
+        "www.truesec.com",
+        "itsecurityguru.org",
+        "www.7-zip.org",
+        "www.netscantools.com"
+      ],
+      "scores": [
+        {
+          "type": "md5",
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 28,
+          "missed": [
+            "0f7b6bb3a239cf7a668a8625e6332639",
+            "2940779f88cf063ca5dcf861ec7bf325",
+            "2acf0461cb310ad4109cce68e4c07afe",
+            "33a406d761bba10d201bdbf87d42953b",
+            "3d18a75d8baa6693b471d0fa85a62c39",
+            "3d55ec08f082e2f149216c6cd60e0fdf",
+            "3f63951399f8cd578e2a6faed2c9c0f0",
+            "4edc0efe1fd24f4f9ea234b83fcaeb6a",
+            "603d91d52be2d92e2d67866d06272fb0",
+            "64f8e1b825887afe3130af4bf4611c21",
+            "6b7bba769db3701e13214cb70ca5a54d",
+            "74d5d4e9a556a6170f19893e7ffdeffa",
+            "7d827558e7841cc2887fc99537c1c97e",
+            "7e4de8af0f2eb3686ab73212edba48f7",
+            "8ea891a3b4049aa059f9bce52574be5c",
+            "9ce8e06f1de868e553758b242b82a1c4",
+            "9df999f142f137b0794b8afcaaedc588",
+            "9f801240af1124b66defcd4b4ae63f2a",
+            "a18d79e94229fdf02ef091cf974ed546",
+            "a94a0bc0ff90b0466c36326598714fa4",
+            "cf1951f7084a180094c7092c7bb54998",
+            "d24cd19a50e6d574a0cfdfc07c6d22bb",
+            "de8f808ba308e34097afa5c3136a0640",
+            "e5cf95b6bd04b89447e6c4ed71105a1c",
+            "eefcd1ab5b3638c870730e459d3545ed",
+            "ef29dc7b8f5a7b05706215f0f71f7995",
+            "efd6896140a769c2f7142cefbd68fc3d",
+            "fd380db23531bb7bb610a7b32fc2a6d5"
+          ],
+          "extra": [],
+          "not_in_text": 28,
+          "precision": 1.0,
+          "recall": 0.17647058823529413,
+          "text_recall": 1.0
+        },
+        {
+          "type": "sha1",
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 27,
+          "missed": [
+            "02bb630faf77a91c7de6b031b54de4467ab9da6f",
+            "09f85d9c0de66c8f807bd1e12f55617e3fed3bf8",
+            "1ff0c089c5a3b93e95c337e7644119c7bd7133c6",
+            "2347cba8679297a3547aa0e250f48690cb18cbc5",
+            "33339e5c0523123343e211e3b73ca89360d10621",
+            "4f43f7a18761312f7e71c2fbdef2cae39c55cf56",
+            "525d1d0cc5eb6ceec9c16ee76d316db3feb849a6",
+            "5263a135f09185aa44f6b73d2f8160f56779706d",
+            "57e46697761aa19423765497e9e6a8abbd3f94a9",
+            "5bf2adc96db955268326fb5c58796ccfacd3c673",
+            "5d868fefb0cb93a2fe79d97d95abf1474cfb4456",
+            "669cb358392a71dd68f684c0ba68df2106e6db36",
+            "72078bb1fba164e99308763c05d273fa24549c4f",
+            "73ee462cb96f4857f9f5bbdc4cada5800f2b8932",
+            "7866d3df2c8a14c3c09089d874ce3d80d76fffda",
+            "94ed0a9c9c9fe568dc814218edeb17b951fc78a8",
+            "9d0c956524c0d93a1b215ae37753f05bc18bb343",
+            "9f4f702b7a1d9df0fbc93570aa2046316dfeaae4",
+            "a129c2cff13f7672e27f4c43608da2293e1b5bb7",
+            "a420fbd6cb9d10db807251564c1c9e1718c6fbc5",
+            "b8c1772dd0ad018cf3ed4c67eabd16c5c4e751cd",
+            "ca5f0ef0cdf6b6599c4da650a20a6064117ba3a6",
+            "d640d5e632d260ac5a9e26df1bdb9b337f32cbbc",
+            "de858b475bf1b0c16bbc0ab15b21690f739344cd",
+            "efb651a5c755a9a5a96b08ddda736efd0bc03315",
+            "f8425e27fb5340b4d50bdee1800dcc428a7d388f",
+            "fa4f010ffa3a8e970cc4f47e86ff13dbb50c9fec"
+          ],
+          "extra": [],
+          "not_in_text": 27,
+          "precision": 1.0,
+          "recall": 0.12903225806451613,
+          "text_recall": 1.0
+        },
+        {
+          "type": "sha256",
+          "true_positives": 41,
+          "false_positives": 0,
+          "false_negatives": 1,
+          "missed": [
+            "4cb8365b18b1c319d374be0b9d219144c20fb8714e9cf346e655f854d2c60170"
+          ],
+          "extra": [],
+          "not_in_text": 1,
+          "precision": 1.0,
+          "recall": 0.9761904761904762,
+          "text_recall": 1.0
+        },
+        {
+          "type": "domain",
+          "true_positives": 0,
+          "false_positives": 6,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [
+            "itsecurityguru.org",
+            "level.io",
+            "polizei.bwl.de",
+            "www.7-zip.org",
+            "www.netscantools.com",
+            "www.truesec.com"
+          ],
+          "not_in_text": 0,
+          "precision": 0.0,
+          "recall": null,
+          "text_recall": null
+        },
+        {
+          "type": "url",
+          "true_positives": 0,
+          "false_positives": 4,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [
+            "https://itsecurityguru.org/2024/07/23/privilege-escalation-unravelling-a-novel-cyber-attack-technique",
+            "https://www.7-zip.org",
+            "https://www.netscantools.com/nstpromain.html",
+            "https://www.truesec.com/hub/blog/akira-ransomware-and-exploitation-of-cisco-anyconnect-vulnerability-cve-2020-3259"
+          ],
+          "not_in_text": 0,
+          "precision": 0.0,
+          "recall": null,
+          "text_recall": null
+        },
+        {
+          "type": "email",
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [
+            "cybercrime@polizei.bwl.de"
+          ],
+          "not_in_text": 0,
+          "precision": 0.0,
+          "recall": null,
+          "text_recall": null
+        },
+        {
+          "type": "cve",
+          "true_positives": 8,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [],
+          "not_in_text": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "text_recall": 1.0
+        }
+      ]
+    },
+    "aa24-131a": {
+      "indicators": 11,
+      "techniques": 17,
+      "entities": [
+        "actor:FIN7",
+        "malware:Black Basta",
+        "malware:Cobalt Strike",
+        "malware:QakBot",
+        "tool:Mimikatz",
+        "tool:BITSAdmin",
+        "tool:ConnectWise",
+        "tool:PsExec",
+        "tool:Quick Assist",
+        "tool:Rclone",
+        "tool:Tor"
+      ],
+      "domains": [
+        "moereng.com",
+        "exckicks.com"
+      ],
+      "scores": [
+        {
+          "type": "ipv4",
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [],
+          "not_in_text": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "text_recall": 1.0
+        },
+        {
+          "type": "domain",
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [],
+          "not_in_text": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "text_recall": 1.0
+        },
+        {
+          "type": "technique",
+          "true_positives": 9,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "missed": [],
+          "extra": [
+            "T1021.001",
+            "T1047",
+            "T1078",
+            "T1219",
+            "T1219.002",
+            "T1566.004",
+            "T1667",
+            "T1684"
+          ],
+          "not_in_text": 0,
+          "precision": 0.5294117647058824,
+          "recall": 1.0,
+          "text_recall": 1.0
+        }
+      ]
+    }
+  }
+}

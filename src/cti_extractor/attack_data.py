@@ -34,7 +34,24 @@ def build_compact(bundle: dict) -> dict:
     techniques: dict[str, dict] = {}
     groups: list[dict] = []
     software: list[dict] = []
-    for obj in bundle.get("objects", []):
+    objects = bundle.get("objects", [])
+
+    # Old technique IDs MITRE revoked in favour of a new one (e.g. T1562.001 -> T1685).
+    # Older reports still cite the old IDs, so we keep a map instead of dropping them.
+    patterns = [o for o in objects if o.get("type") == "attack-pattern" and o.get("id")]
+    stix_to_attack = {o["id"]: _attack_id(o) for o in patterns}
+    active_stix = {o["id"] for o in patterns if _active(o)}
+    replaced = {}
+    for rel in objects:
+        if rel.get("type") == "relationship" and rel.get("relationship_type") == "revoked-by":
+            old, new = stix_to_attack.get(rel.get("source_ref")), stix_to_attack.get(rel.get("target_ref"))
+            if old and new and old != new and rel.get("target_ref") in active_stix:
+                replaced[old] = new
+    # The GitHub bundle has no collection object with a release number, so record
+    # the newest modification date as "data as of".
+    data_as_of = max((o.get("modified", "") for o in objects), default="")[:10] or None
+
+    for obj in objects:
         kind = obj.get("type")
         if not _active(obj):
             continue
@@ -57,8 +74,11 @@ def build_compact(bundle: dict) -> dict:
                 "aliases": obj.get("x_mitre_aliases", []),
             })
 
+    replaced = {old: new for old, new in replaced.items() if old not in techniques}
     return {
         "built": date.today().isoformat(),
+        "data_as_of": data_as_of,
+        "replaced": dict(sorted(replaced.items())),
         "techniques": dict(sorted(techniques.items())),
         "groups": sorted(groups, key=lambda g: g["id"]),
         "software": sorted(software, key=lambda s: s["id"]),
@@ -78,6 +98,8 @@ def update_data(dest: Path = DATA_DIR) -> dict:
     load_attack.cache_clear()
     return {
         "built": compact["built"],
+        "data_as_of": compact["data_as_of"],
+        "replaced_ids": len(compact["replaced"]),
         "techniques": len(compact["techniques"]),
         "groups": len(compact["groups"]),
         "software": len(compact["software"]),

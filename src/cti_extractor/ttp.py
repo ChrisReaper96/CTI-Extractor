@@ -63,19 +63,48 @@ def _name_index() -> tuple[PhraseMatcher, dict[str, list[str]]]:
     return PhraseMatcher(set(usable)), usable
 
 
+# Advice sections describe what DEFENDERS should do ("use password managers",
+# "enable multi-factor authentication"), so technique names there are not attacker
+# behaviour. Name matching stops at the first such heading; explicit IDs still count.
+_ADVICE_HEADING = re.compile(
+    r"(?im)^[ \t\xa0]*(?:recommended\s+)?(?:mitigations?|recommendations)[ \t\xa0:]*$"
+)
+_MIN_ADVICE_POSITION = 0.2  # earlier headings are a table of contents, not the section
+
+
+def narrative_part(text: str) -> str:
+    """The text before the mitigations/recommendations section."""
+    for m in _ADVICE_HEADING.finditer(text):
+        if m.start() >= len(text) * _MIN_ADVICE_POSITION:
+            return text[: m.start()]
+    return text
+
+
+def resolve_id(tid: str) -> str | None:
+    """Current ATT&CK ID for `tid`, following revocations (T1562.001 -> T1685)."""
+    data = load_attack()
+    if tid in data["techniques"]:
+        return tid
+    return data.get("replaced", {}).get(tid)
+
+
 def extract_techniques(text: str, match_names: bool = True) -> list[Technique]:
     techniques = load_attack()["techniques"]
     counts: Counter[str] = Counter()
     methods: dict[str, set[str]] = defaultdict(set)
+    legacy: dict[str, set[str]] = defaultdict(set)
 
     for m in _TECHNIQUE_ID.finditer(text):
-        if m.group() in techniques:
-            counts[m.group()] += 1
-            methods[m.group()].add("id")
+        tid = resolve_id(m.group())
+        if tid:
+            counts[tid] += 1
+            methods[tid].add("id")
+            if tid != m.group():
+                legacy[tid].add(m.group())
 
     if match_names:
         matcher, ids_by_name = _name_index()
-        for name, n in matcher.find(text).items():
+        for name, n in matcher.find(narrative_part(text)).items():
             tid = ids_by_name[name][0]
             counts[tid] += n
             methods[tid].add("name")
@@ -87,6 +116,7 @@ def extract_techniques(text: str, match_names: bool = True) -> list[Technique]:
             tactics=techniques[tid]["tactics"],
             count=counts[tid],
             matched_by=sorted(methods[tid]),
+            legacy_ids=sorted(legacy[tid]),
         )
         for tid in sorted(counts)
     ]

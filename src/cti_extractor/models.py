@@ -11,6 +11,8 @@ class Indicator:
     value: str
     count: int = 1
     private: bool = False  # private/reserved IP ranges
+    defanged: bool = False  # written defanged at least once (strong "this is an IOC" signal)
+    reference: bool = False  # looks like a citation/contact (benign list, or plain in a defanging report)
 
 
 @dataclass
@@ -20,6 +22,7 @@ class Technique:
     tactics: list[str]
     count: int = 1
     matched_by: list[str] = field(default_factory=list)  # "id" and/or "name"
+    legacy_ids: list[str] = field(default_factory=list)  # revoked IDs in the text that map here
 
 
 @dataclass

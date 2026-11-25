@@ -74,16 +74,57 @@ def _is_private(ip: str) -> bool:
     return not ipaddress.ip_address(ip).is_global
 
 
-def extract_iocs(text: str, include_private: bool = True) -> list[Indicator]:
-    """Extract and deduplicate IOCs from raw (possibly defanged) text."""
-    text = refang(text)
+@lru_cache(maxsize=1)
+def _benign() -> tuple[frozenset[str], tuple[str, ...]]:
+    """(exact domains, public suffixes) from data/benign_domains.txt."""
+    data = resources.files("cti_extractor").joinpath("data/benign_domains.txt").read_text(encoding="utf-8")
+    entries = [line.strip().lower() for line in data.splitlines() if line.strip() and not line.startswith("#")]
+    return frozenset(e for e in entries if not e.startswith(".")), tuple(e for e in entries if e.startswith("."))
+
+
+def is_benign_domain(domain: str) -> bool:
+    domain = domain.lower().rstrip(".")
+    exact, suffixes = _benign()
+    if domain.endswith(suffixes):
+        return True
+    parts = domain.split(".")
+    return any(".".join(parts[i:]) in exact for i in range(len(parts) - 1))
+
+
+# "version 1.1.3.0", "v1.2.3.4", "ver. 10.0.0.1" are version numbers, not IPs.
+_VERSION_BEFORE = re.compile(r"(?:\bversion|\bver\.?|\bv)\s*$", re.I)
+
+_NETWORK_NAMES = ("domain", "url", "email")
+
+
+def _url_host(url: str) -> str:
+    # Half-defanged text such as "http://1.2.3[.]4/" makes urlsplit raise
+    # "Invalid IPv6 URL" because of the brackets; treat it as having no host.
+    try:
+        return (urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def _host(kind: str, value: str) -> str:
+    if kind == "url":
+        return _url_host(value)
+    if kind == "email":
+        return value.rsplit("@", 1)[-1]
+    return value
+
+
+def _find(text: str) -> list[tuple[str, str]]:
+    """Every (type, value) occurrence in `text`, in order of type."""
     found: list[tuple[str, str]] = []
 
     urls = [m.group().rstrip(_TRAILING_PUNCT) for m in _URL.finditer(text)]
     found += [("url", u) for u in urls]
-    url_hosts = {(urlsplit(u).hostname or "").lower() for u in urls}
+    url_hosts = {_url_host(u) for u in urls}
 
-    found += [("ipv4", m.group()) for m in _IPV4.finditer(text)]
+    for m in _IPV4.finditer(text):
+        if not _VERSION_BEFORE.search(text[max(0, m.start() - 12):m.start()]):
+            found.append(("ipv4", m.group()))
     for m in _IPV6.finditer(text):
         try:
             found.append(("ipv6", str(ipaddress.IPv6Address(m.group()))))
@@ -104,8 +145,26 @@ def extract_iocs(text: str, include_private: bool = True) -> list[Indicator]:
     for kind, pattern in _HASHES.items():
         found += [(kind, m.group().lower()) for m in pattern.finditer(text)]
     found += [("cve", m.group().upper()) for m in _CVE.finditer(text)]
+    return found
 
+
+def extract_iocs(text: str, include_private: bool = True, include_references: bool = False) -> list[Indicator]:
+    """Extract and deduplicate IOCs from raw (possibly defanged) text.
+
+    Pass the ORIGINAL text: comparing it with the refanged text tells us which
+    indicators the author defanged. Analysts defang real IOCs and leave citations
+    alone, so in a report that defangs anything, plain domains/URLs/emails are
+    treated as references. Domains on the benign list are always references.
+    References are dropped unless `include_references` is set.
+    """
+    found = _find(refang(text))
     counts = Counter(found)
+    plain = Counter(_find(text))
+    defanged = {key for key, n in counts.items() if n > plain[key]}
+    # A domain is defanged if any URL/email on it was.
+    defanged_hosts = {_host(k, v) for k, v in defanged if k in _NETWORK_NAMES}
+    report_defangs = any(k in _NETWORK_NAMES or k in ("ipv4", "ipv6") for k, _ in defanged)
+
     indicators: list[Indicator] = []
     seen: set[tuple[str, str]] = set()
     for key in found:  # preserve first-appearance order
@@ -116,7 +175,14 @@ def extract_iocs(text: str, include_private: bool = True) -> list[Indicator]:
         private = kind in ("ipv4", "ipv6") and _is_private(value)
         if private and not include_private:
             continue
-        indicators.append(Indicator(type=kind, value=value, count=counts[key], private=private))
+        is_defanged = key in defanged or (kind in _NETWORK_NAMES and _host(kind, value) in defanged_hosts)
+        reference = kind in _NETWORK_NAMES and (
+            is_benign_domain(_host(kind, value)) or (report_defangs and not is_defanged)
+        )
+        if reference and not include_references:
+            continue
+        indicators.append(Indicator(type=kind, value=value, count=counts[key], private=private,
+                                    defanged=is_defanged, reference=reference))
 
     indicators.sort(key=lambda i: TYPE_ORDER.index(i.type))
     return indicators

@@ -13,12 +13,14 @@ def extract(
     source: str = "<text>",
     include_private: bool = True,
     match_technique_names: bool = True,
+    include_references: bool = False,
 ) -> Report:
     """Run every extractor over `text` and return a single Report."""
     clean = refang(text)
     return Report(
         source=source,
-        indicators=extract_iocs(clean, include_private=include_private),
+        # IOCs get the original text: they need to see what the author defanged.
+        indicators=extract_iocs(text, include_private=include_private, include_references=include_references),
         techniques=extract_techniques(clean, match_names=match_technique_names),
         entities=extract_entities(clean),
     )

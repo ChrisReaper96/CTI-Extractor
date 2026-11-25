@@ -13,13 +13,18 @@ def to_json(report: Report) -> str:
     return json.dumps(report.to_dict(), indent=2, ensure_ascii=False)
 
 
+def _notes(i) -> str:
+    return ";".join(n for n, on in (("private", i.private), ("defanged", i.defanged),
+                                    ("reference", i.reference)) if on)
+
+
 def to_csv(report: Report) -> str:
     """One row per finding: category, type, value, name, count, details."""
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator="\n")
     writer.writerow(["category", "type", "value", "name", "count", "details"])
     for i in report.indicators:
-        writer.writerow(["indicator", i.type, i.value, "", i.count, "private" if i.private else ""])
+        writer.writerow(["indicator", i.type, i.value, "", i.count, _notes(i)])
     for t in report.techniques:
         writer.writerow(["technique", "attack-pattern", t.id, t.name, t.count, ";".join(t.tactics)])
     for e in report.entities:
@@ -51,7 +56,8 @@ def to_markdown(report: Report, obsidian: bool = False) -> str:
         lines += ["| ID | Technique | Tactics | Mentions | Matched by |", "|---|---|---|---|---|"]
         for t in report.techniques:
             name = f"[[{t.id} — {t.name}\\|{t.name}]]" if obsidian else t.name
-            lines.append(f"| {t.id} | {name} | {', '.join(t.tactics)} | {t.count} | {', '.join(t.matched_by)} |")
+            by = ", ".join(t.matched_by) + (f" (as {', '.join(t.legacy_ids)})" if t.legacy_ids else "")
+            lines.append(f"| {t.id} | {name} | {', '.join(t.tactics)} | {t.count} | {by} |")
     else:
         lines.append("_None found._")
     lines.append("")
@@ -60,7 +66,7 @@ def to_markdown(report: Report, obsidian: bool = False) -> str:
     if report.indicators:
         lines += ["| Type | Value | Mentions | Note |", "|---|---|---|---|"]
         for i in report.indicators:
-            lines.append(f"| {i.type} | `{_md_escape(i.value)}` | {i.count} | {'private' if i.private else ''} |")
+            lines.append(f"| {i.type} | `{_md_escape(i.value)}` | {i.count} | {_notes(i).replace(';', ', ')} |")
     else:
         lines.append("_None found._")
     lines.append("")

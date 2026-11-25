@@ -28,6 +28,16 @@ _COMMON_WORDS = {
     "Snake", "Soldier", "Solar", "Spark", "Strider", "Tick", "Trinity", "Sidewinder",
 }
 
+# Longer proper names that CONTAIN an actor/software name but mean something else.
+# They are matched (longest-first wins) and then discarded, so "Royal" inside
+# "Royal Canadian Mounted Police" is not reported as the Royal ransomware.
+_BLOCKERS = {
+    "Royal Canadian Mounted Police", "Royal Mail", "Royal Navy", "Royal Air Force",
+    "Royal Bank", "Royal Dutch", "Royal Family", "Royal Society", "Royal Mint",
+    "Play Store", "Google Play", "Empire State", "Galactic Empire", "Solar System",
+    "Equation Editor", "Office Equation Editor", "Snake case", "Mantis Bug Tracker",
+}
+
 # Short names must also match case exactly ("APT1", "Tor", "RTM").
 _CASE_SENSITIVE_MAX_LEN = 5
 
@@ -48,7 +58,11 @@ def _index() -> tuple[PhraseMatcher, dict[str, list[dict]]]:
                 by_alias[alias].append(rec)
 
     case_sensitive = {a for a in by_alias if len(a) <= _CASE_SENSITIVE_MAX_LEN or a in _COMMON_WORDS}
-    return PhraseMatcher(set(by_alias), case_sensitive), by_alias
+    # Each pass scans the text independently, so a blocker must sit in the same pass
+    # as the name it protects. Every blocker contains a _COMMON_WORDS name, and those
+    # are case-sensitive, so blockers go in the case-sensitive pass.
+    assert all(any(w in b.split() for w in _COMMON_WORDS) for b in _BLOCKERS)
+    return PhraseMatcher(set(by_alias) | _BLOCKERS, case_sensitive | _BLOCKERS), by_alias
 
 
 def extract_entities(text: str) -> list[Entity]:
@@ -58,7 +72,7 @@ def extract_entities(text: str) -> list[Entity]:
     records: dict[str, dict] = {}
 
     for alias, n in matcher.find(text).items():
-        for rec in by_alias[alias]:
+        for rec in by_alias.get(alias, []):  # blockers have no records
             counts[rec["id"]] += n
             aliases[rec["id"]].add(alias)
             records[rec["id"]] = rec
