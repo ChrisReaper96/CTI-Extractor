@@ -1,0 +1,26 @@
+file,title,publisher,page_date,url
+benchmarks/cisa/aa23-165a.html,Understanding Ransomware Threat Actors: LockBit,CISA,2023-06-14,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+benchmarks/cisa/aa23-320a.html,Scattered Spider,CISA,2025-07-29,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a
+benchmarks/cisa/aa23-352a.html,#StopRansomware: Play Ransomware,CISA,2025-06-04,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a
+benchmarks/cisa/aa24-109a.html,#StopRansomware: Akira Ransomware,CISA,2025-11-13,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-109a
+benchmarks/cisa/aa24-131a.html,#StopRansomware: Black Basta,CISA,2024-11-08,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-131a
+benchmarks/heldout/aa23-061a.html,#StopRansomware: Blacksuit (Royal) Ransomware,CISA,2024-08-27,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-061a
+benchmarks/heldout/aa23-158a.html,#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability,CISA,2023-06-07,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a
+benchmarks/heldout/aa23-263a.html,#StopRansomware: Snatch Ransomware,CISA,2023-09-20,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-263a
+benchmarks/heldout/aa23-284a.html,#StopRansomware: AvosLocker Ransomware (Update),CISA,2023-10-11,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-284a
+benchmarks/heldout/aa23-325a.html,#StopRansomware: LockBit 3.0 Ransomware Affiliates Exploit CVE 2023-4966 Citrix Bleed Vulnerability,CISA,2023-11-21,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a
+benchmarks/heldout/aa23-353a.html,#StopRansomware: ALPHV Blackcat,CISA,2024-02-27,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-353a
+benchmarks/heldout/aa24-060a.html,#StopRansomware: Phobos Ransomware,CISA,2024-02-29,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-060a
+benchmarks/heldout/aa24-242a.html,#StopRansomware: RansomHub Ransomware,CISA,2024-08-29,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-242a
+benchmarks/heldout/aa25-071a.html,#StopRansomware: Medusa Ransomware,CISA,2026-08-18,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
+intel/advisories/AA26-097A/v1/source.html,Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure,CISA,2026-07-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a
+intel/advisories/AA26-113A/v1/source.html,Defending Against China-Nexus Covert Networks of Compromised Devices,CISA,2026-04-23,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a
+intel/advisories/AA26-194A/v1/source.html,Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting,CISA,2026-07-13,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a
+intel/advisories/AA26-204A/v1/source.html,Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite,CISA,2026-07-23,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a
+intel/advisories/AA26-222A/v1/source.html,#StopRansomware: Gunra Ransomware,CISA,2026-08-10,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a
+intel/advisories/AA26-231A/v1/source.html,Defending Against an Active Threat to Siemens S7 Series PLCs,CISA,2026-08-19,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a
+intel/advisories/AA26-237A/v1/source.html,A Tale of Two SOCs: Insights From Two Red Team Assessments,CISA,2026-08-25,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a
+intel/advisories/AA26-251A/v1/source.html,China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies,CISA,2026-09-08,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+intel/advisories/AA26-281A/v1/source.html,Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data,CISA,2026-10-08,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a
+intel/advisories/AA26-293A/v1/source.html,#StopRansomware: SafePay Ransomware,CISA,2026-10-20,https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a
+samples/fbi-flash-ac-000001-mw-kimsuky-qr.pdf,North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities (FLASH AC-000001-MW),FBI,2026-01-08,

@@ -1,12 +1,33 @@
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
-.venv/
-.pytest_cache/
 build/
 dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Generated output and caches
 output/
+cache/
 *.raw.json
 # Derived from intel/advisories on every run; never committed
 intel/*.db
 intel/*.tmp
+
+# Ad-hoc downloaded reports (curated inputs live in benchmarks/, intel/ and samples/)
+downloads/
+reports/
+
+# Local notes
+PROGRESS.md

@@ -1,0 +1,233 @@
+===============================================================================
+                     CTI-EXTRACTOR - HOW TO USE IT (HowToDoIt)
+===============================================================================
+
+All commands below are for PowerShell (or the VS Code terminal) on Windows.
+
+
+-------------------------------------------------------------------------------
+1. OPEN THE PROJECT FOLDER
+-------------------------------------------------------------------------------
+    cd C:\Dev\MyProjects\CTI-Extractor
+
+
+-------------------------------------------------------------------------------
+2. ACTIVATE THE VIRTUAL ENVIRONMENT
+-------------------------------------------------------------------------------
+The tool is already installed inside the ".venv" folder. Activate it:
+
+    .venv\Scripts\Activate.ps1
+
+You will see "(.venv)" at the start of the prompt line. Now the
+"cti-extract" command works.
+
+If PowerShell says "running scripts is disabled on this system", either
+run this once:
+    Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+or skip activation and call the program directly every time:
+    .venv\Scripts\cti-extract.exe extract ...
+
+NOTE: "python" is NOT on this PC's PATH (typing it opens the Microsoft
+Store). Use the "py" launcher to create a venv, and the venv's own
+python (.venv\Scripts\python.exe) for everything else.
+
+(First-time setup on a NEW computer - OR after moving/copying the project
+ folder:
+    py -3.14 -m venv .venv
+    .venv\Scripts\python -m pip install -e ".[dev]"   )
+
+WARNING - never move or copy the .venv folder. A venv remembers the folder
+it was created in. After a move it silently keeps running the code from the
+OLD location. If you move the project, delete .venv and run the setup
+above again. To check which code is really being used:
+    .venv\Scripts\python -c "import cti_extractor; print(cti_extractor.__file__)"
+The path printed must be inside the current project folder.
+
+
+-------------------------------------------------------------------------------
+3. YOUR FIRST RUN - THE SAMPLE REPORT
+-------------------------------------------------------------------------------
+A fake APT29 report is included for practice:
+
+    cti-extract extract tests\fixtures\sample_report.txt -f md
+
+Output (shortened):
+
+    ## Threat Actors & Software
+    | Type    | ATT&CK ID | Name          | Mentions | Matched as                  |
+    | actor   | G0016     | APT29         | 4        | APT29, Cozy Bear, NOBELIUM  |
+    | malware | S0154     | Cobalt Strike | 1        | Cobalt Strike               |
+    | tool    | S0552     | AdFind        | 1        | AdFind                      |
+    | tool    | S0002     | Mimikatz      | 1        | Mimikatz                    |
+
+    ## MITRE ATT&CK Techniques
+    | ID        | Technique             | Tactics                 | Matched by |
+    | T1003     | OS Credential Dumping | credential-access       | name       |
+    | T1053.005 | Scheduled Task        | execution, persistence..| id, name   |
+    | T1059.001 | PowerShell            | execution               | id, name   |
+
+    ## Indicators of Compromise
+    | url    | https://invite-portal.com/agenda/download.php?id=7731 |
+    | url    | http://185.220.101.47/stage2.bin                      |
+    | domain | invite-portal.com                                     |
+    | ipv4   | 185.220.101.47                                        |
+    | ipv4   | 10.20.30.40                          (private)        |
+    | md5    | d41d8cd98f00b204e9800998ecf8427e                      |
+    | cve    | CVE-2023-38831                                        |
+    ...
+
+Notice that the report said "hxxps://invite-portal[.]com" (defanged) and
+the tool turned it back into a real URL.
+
+
+-------------------------------------------------------------------------------
+4. THE DIFFERENT WAYS TO GIVE IT A REPORT
+-------------------------------------------------------------------------------
+ a) A text / markdown file
+        cti-extract extract C:\path\to\report.txt
+
+ b) A PDF
+        cti-extract extract C:\path\to\report.pdf
+
+ c) A saved web page
+        cti-extract extract C:\path\to\page.html
+
+ d) A URL straight from the internet
+        cti-extract extract https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a -f md
+
+ e) Text typed or pasted directly (use "-")
+        "APT28 used T1566 from hxxp://bad[.]ru" | cti-extract extract - -f md
+
+    Output:
+        | actor | G0007 | APT28    | 1 | APT28 |
+        | T1566 | Phishing | initial-access | 1 | id |
+        | url    | http://bad.ru |
+        | domain | bad.ru        |
+
+ f) Many reports at once
+        cti-extract extract report1.pdf report2.html https://... -f md -o results
+    -> creates a "results" folder with one file per report.
+
+
+-------------------------------------------------------------------------------
+5. CHOOSING THE OUTPUT FORMAT  (-f)
+-------------------------------------------------------------------------------
+ JSON (default) - full detail, for scripts or other tools
+        cti-extract extract report.pdf
+
+        {
+          "source": "report.pdf",
+          "indicators": [
+            { "type": "url", "value": "https://...", "count": 1, "private": false },
+            ...
+          ],
+          "techniques": [ ... ],
+          "entities":   [ ... ]
+        }
+
+ CSV - opens in Excel, one row per finding
+        cti-extract extract report.pdf -f csv -o report.csv
+
+        category,type,value,name,count,details
+        indicator,url,http://185.220.101.47/stage2.bin,,1,
+        indicator,ipv4,10.20.30.40,,1,private
+        technique,attack-pattern,T1003,OS Credential Dumping,1,credential-access
+        entity,actor,G0016,APT29,4,APT29;Cozy Bear;NOBELIUM
+
+ Markdown - readable tables
+        cti-extract extract report.pdf -f md -o report.md
+
+
+-------------------------------------------------------------------------------
+6. SAVING TO A FILE  (-o)
+-------------------------------------------------------------------------------
+Without -o the result is printed on the screen. With -o it is saved:
+
+    cti-extract extract report.pdf -f md -o output\report.md
+
+
+-------------------------------------------------------------------------------
+7. EXTRA OPTIONS
+-------------------------------------------------------------------------------
+ --no-private   Remove internal IPs (10.x.x.x, 192.168.x.x, 127.0.0.1 ...)
+                    cti-extract extract report.pdf --no-private
+
+ --keep-references
+                Keep domains/URLs/emails that look like citations or contacts
+                (cisa.gov, crowdstrike.com, or any plain link in a report that
+                defangs its real IOCs). They are hidden by default and get the
+                note "reference" when kept.
+                    cti-extract extract report.pdf --keep-references
+
+ --ids-only     Only find techniques written as IDs (T1059). Turns off
+                name matching -> fewer results but almost no false positives.
+                    cti-extract extract report.pdf --ids-only
+
+ --obsidian     (Markdown only) Turns technique names into Obsidian links
+                like [[T1059.001 — PowerShell|PowerShell]] that connect to
+                your "Claude Seccond Brain\Mitre ATT&CK" notes.
+                    cti-extract extract report.pdf -f md --obsidian -o note.md
+                Then copy note.md into your Obsidian vault.
+
+ --help         Show all options
+                    cti-extract extract --help
+
+
+-------------------------------------------------------------------------------
+8. UPDATING THE ATT&CK DATA
+-------------------------------------------------------------------------------
+MITRE releases new ATT&CK versions a few times per year (new groups,
+malware, techniques). To get the latest (needs internet, about 1 minute):
+
+    cti-extract update-data
+
+    -> {'built': '2026-11-25', 'data_as_of': ..., 'replaced_ids': 146,
+        'techniques': 706, 'groups': 178, 'software': 842}
+
+   "replaced_ids" = old technique IDs MITRE retired (e.g. T1562.001 is now
+   T1685). Old reports still use them, so the tool maps them to the new ID.
+
+
+-------------------------------------------------------------------------------
+9. RUNNING THE TESTS
+-------------------------------------------------------------------------------
+After you change any code, check nothing broke:
+
+    .venv\Scripts\python -m pytest -q
+
+    -> 41 passed
+
+ Measure accuracy against CISA's own STIX files (see benchmarks\README.md):
+    .venv\Scripts\python benchmarks\run_benchmark.py mylabel heldout
+
+
+-------------------------------------------------------------------------------
+10. USING IT FROM YOUR OWN PYTHON CODE
+-------------------------------------------------------------------------------
+    from cti_extractor import extract
+    from cti_extractor.ingest import load
+
+    text = load("report.pdf")              # or a URL
+    report = extract(text, source="report.pdf")
+
+    for ioc in report.indicators:
+        print(ioc.type, ioc.value)
+    for t in report.techniques:
+        print(t.id, t.name)
+    for e in report.entities:
+        print(e.type, e.name)
+
+
+-------------------------------------------------------------------------------
+QUICK CHEAT SHEET
+-------------------------------------------------------------------------------
+  cti-extract extract FILE                     JSON on screen
+  cti-extract extract FILE -f md               Markdown on screen
+  cti-extract extract FILE -f csv -o out.csv   save CSV for Excel
+  cti-extract extract URL -f md                analyse a web page
+  cti-extract extract A B C -o results         many reports -> folder
+  cti-extract extract FILE --no-private        hide internal IPs
+  cti-extract extract FILE --ids-only          only explicit T-IDs
+  cti-extract extract FILE -f md --obsidian    Obsidian-linked note
+  cti-extract update-data                      refresh ATT&CK data
+  .venv\Scripts\python -m pytest -q            run the tests
